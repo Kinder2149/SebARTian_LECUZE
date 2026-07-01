@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="SebARTian Lecuze — Commandes privées de peintures à l'huile à Lyon. Portrait, paysage, animal — votre vision, sa maîtrise. Places limitées.">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="SebARTian Lecuze">
+  <meta property="og:title" content="Commandes privées — SebARTian Lecuze, peintre à l'huile">
+  <meta property="og:description" content="Sebastien Lecuze accepte un nombre limité de commandes privées chaque année. Portrait, paysage, animal — votre vision, sa maîtrise.">
+  <meta property="og:image" content="asset/1782477015244.jpg">
+  <meta property="og:url" content="https://www.sebastianlecuze.art/commissions.html">
+  <title>Commandes privées — SebARTian Lecuze</title>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "name": "Commandes privées — SebARTian Lecuze",
+    "description": "Peintures à l'huile sur commande : portrait, paysage, animal. Places limitées.",
+    "url": "https://www.sebastianlecuze.art/commissions.html",
+    "provider": { "@type": "Person", "name": "Sebastien Lecuze", "address": { "@type": "PostalAddress", "addressLocality": "Lyon", "addressCountry": "FR" } },
+    "areaServed": "FR",
+    "contactPoint": { "@type": "ContactPoint", "email": "contact@sebastianlecuze.art" }
+  }
+  </script>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ── Navigation ──────────────────────────────────────────────────────── -->
+  <nav class="site-nav" id="site-nav">
+    <a href="index.html" class="nav-logo">Seb<span>ART</span>ian Lecuze</a>
+
+    <ul class="nav-links">
+      <li><a href="works.html" data-key="nav_works">Œuvres</a></li>
+      <li><a href="commissions.html" class="active" data-key="nav_commissions">Commandes</a></li>
+      <li><a href="about.html" data-key="nav_about">À propos</a></li>
+      <li><a href="testimonials.html" data-key="nav_reviews">Avis</a></li>
+      <li><a href="contact.html" data-key="nav_contact">Contact</a></li>
+    </ul>
+
+    <div class="nav-right">
+      <div class="lang-toggle">
+        <button class="lang-btn active" data-lang="fr" onclick="applyLang('fr')">FR</button>
+        <span class="lang-sep">/</span>
+        <button class="lang-btn" data-lang="en" onclick="applyLang('en')">EN</button>
+      </div>
+    </div>
+
+    <button class="nav-hamburger" aria-label="Menu" id="hamburger">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- Mobile overlay -->
+  <div class="nav-overlay" id="nav-overlay">
+    <button class="nav-overlay-close" id="nav-overlay-close">&times;</button>
+    <a href="works.html" data-key="nav_works">Œuvres</a>
+    <a href="commissions.html" data-key="nav_commissions">Commandes</a>
+    <a href="about.html" data-key="nav_about">À propos</a>
+    <a href="testimonials.html" data-key="nav_reviews">Avis</a>
+    <a href="contact.html" data-key="nav_contact">Contact</a>
+    <div class="lang-toggle">
+      <button class="lang-btn active" data-lang="fr" onclick="applyLang('fr')">FR</button>
+      <span class="lang-sep">/</span>
+      <button class="lang-btn" data-lang="en" onclick="applyLang('en')">EN</button>
+    </div>
+  </div>
+
+  <!-- ── Marquee ──────────────────────────────────────────────────────────── -->
+  <div class="marquee marquee-page-top" aria-hidden="true">
+    <div class="marquee-track">
+      <span>Nature</span><span class="dot">·</span>
+      <span>Lumière</span><span class="dot">·</span>
+      <span>Portrait</span><span class="dot">·</span>
+      <span>Contraste</span><span class="dot">·</span>
+      <span>Réalisme</span><span class="dot">·</span>
+      <span>Huile sur toile</span><span class="dot">·</span>
+      <span>Lyon</span><span class="dot">·</span>
+      <span>Émotion</span><span class="dot">·</span>
+      <span>Nature</span><span class="dot">·</span>
+      <span>Lumière</span><span class="dot">·</span>
+      <span>Portrait</span><span class="dot">·</span>
+      <span>Contraste</span><span class="dot">·</span>
+      <span>Réalisme</span><span class="dot">·</span>
+      <span>Huile sur toile</span><span class="dot">·</span>
+      <span>Lyon</span><span class="dot">·</span>
+      <span>Émotion</span><span class="dot">·</span>
+    </div>
+  </div>
+
+  <!-- ── Hero ─────────────────────────────────────────────────────────────── -->
+  <section class="comm-hero">
+    <div class="reveal">
+      <span class="comm-badge-open" data-key="comm_open_badge">Commandes ouvertes</span>
+      <h1 data-key="comm_page_title">Un portrait peint pour vous.</h1>
+      <p data-key="comm_page_subtitle">Vous avez une vision. Sebastien a la maîtrise technique pour la rendre réelle — avec lumière, précision et émotion.</p>
+    </div>
+  </section>
+
+  <!-- ── Rareté ─────────────────────────────────────────────────────────── -->
+  <section class="comm-rarity">
+    <div class="reveal">
+      <h2 data-key="comm_rarity_title">Un art rare, un engagement total.</h2>
+      <p data-key="comm_rarity_text">Sebastien accepte un nombre limité de commandes privées chaque année.</p>
+      <p class="comm-rarity-slots" data-key="comm_rarity_slots">— Quelques places disponibles —</p>
+    </div>
+  </section>
+
+  <!-- ── Processus ──────────────────────────────────────────────────────── -->
+  <section class="comm-process">
+    <div class="comm-process-header reveal">
+      <span class="eyebrow" data-key="comm_process_eyebrow">Le processus</span>
+      <h2 data-key="comm_process_title">De votre idée à votre mur.</h2>
+    </div>
+    <div class="process-grid">
+      <div class="process-step reveal">
+        <div class="process-num">01</div>
+        <p class="process-title" data-key="step1_title">Contact</p>
+        <p class="process-desc" data-key="step1_desc">Décrivez-moi votre projet par e-mail. Sujet, ambiance, taille souhaitée — tout ce qui vous inspire.</p>
+      </div>
+      <div class="process-step reveal">
+        <div class="process-num">02</div>
+        <p class="process-title" data-key="step2_title">Échange</p>
+        <p class="process-desc" data-key="step2_desc">On définit ensemble le sujet, la taille, la composition et l'ambiance. Devis personnalisé sous 48h.</p>
+      </div>
+      <div class="process-step reveal">
+        <div class="process-num">03</div>
+        <p class="process-title" data-key="step3_title">Création</p>
+        <p class="process-desc" data-key="step3_desc">Je peins. Vous suivez l'avancement si vous le souhaitez. Chaque étape, capturée pour vous.</p>
+      </div>
+      <div class="process-step reveal">
+        <div class="process-num">04</div>
+        <p class="process-title" data-key="step4_title">Livraison</p>
+        <p class="process-desc" data-key="step4_desc">La toile arrive encadrée, prête à accrocher. Livraison soignée en France et à l'international.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── CTA ───────────────────────────────────────────────────────────── -->
+  <section class="comm-cta-band">
+    <div class="reveal">
+      <h2 data-key="comm_cta_title">Prêt à commencer ?</h2>
+      <p data-key="comm_cta_text">Écrivez-moi. Une réponse sous 48 heures, toujours.</p>
+      <a href="mailto:contact@sebastianlecuze.art?subject=Demande%20de%20commande" class="btn btn-primary" data-key="comm_cta_btn">Démarrer une conversation</a>
+    </div>
+  </section>
+
+  <!-- ── FAQ ───────────────────────────────────────────────────────────── -->
+  <section class="comm-faq">
+    <div class="comm-faq-header reveal">
+      <span class="eyebrow" data-key="faq_eyebrow">Questions fréquentes</span>
+      <h2 data-key="faq_title">Ce qu'on me demande souvent.</h2>
+    </div>
+    <div class="faq-list">
+      <div class="faq-item">
+        <button class="faq-question">
+          <span data-key="faq1_q">Combien coûte une commande ?</span>
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-answer">
+          <p data-key="faq1_a">Le tarif dépend des dimensions et de la complexité du sujet. Contactez-moi pour un devis personnalisé.</p>
+        </div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question">
+          <span data-key="faq2_q">Quel est le délai ?</span>
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-answer">
+          <p data-key="faq2_a">Comptez 4 à 8 semaines selon la taille et le sujet choisi.</p>
+        </div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question">
+          <span data-key="faq3_q">Puis-je choisir librement le sujet ?</span>
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-answer">
+          <p data-key="faq3_a">Absolument. Portrait, animal, paysage, scène — c'est votre vision qui guide la toile.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Footer ────────────────────────────────────────────────────────── -->
+  <footer class="site-footer">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-logo">Seb<span>ART</span>ian Lecuze</div>
+        <p class="footer-tagline" data-key="footer_tagline">Peintre à l'huile · Lyon, France</p>
+        <a href="mailto:contact@sebastianlecuze.art" class="footer-email">contact@sebastianlecuze.art</a>
+      </div>
+      <div>
+        <p class="footer-nav-title" data-key="footer_nav_title">Navigation</p>
+        <ul class="footer-nav-list">
+          <li><a href="works.html" data-key="footer_works">Œuvres originales</a></li>
+          <li><a href="commissions.html" data-key="footer_commissions">Commandes privées</a></li>
+          <li><a href="about.html" data-key="footer_about">À propos</a></li>
+          <li><a href="testimonials.html" data-key="nav_reviews">Avis</a></li>
+          <li><a href="contact.html" data-key="footer_contact">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="footer-newsletter-title" data-key="footer_newsletter_title">Restez informé</p>
+        <p class="footer-newsletter-text" data-key="footer_newsletter_text">Nouvelles œuvres, disponibilités de commande — en avant-première.</p>
+        <form class="newsletter-form" onsubmit="return false;">
+          <input type="email" data-key-placeholder="footer_newsletter_placeholder" placeholder="Votre e-mail">
+          <button type="submit" data-key="footer_newsletter_btn">OK →</button>
+        </form>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span class="footer-copy" data-key="footer_copy">© 2025 SebARTian Lecuze — Tous droits réservés</span>
+      <div class="footer-socials">
+        <a href="#" aria-label="Instagram">Instagram</a>
+        <a href="#" aria-label="Facebook">Facebook</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="data/paintings.js"></script>
+  <script src="js/lang.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

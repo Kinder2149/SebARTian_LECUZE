@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="SebARTian Lecuze — Collection complète de peintures à l'huile originales. Nature et portraits réalistes, disponibles à Lyon.">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="SebARTian Lecuze">
+  <meta property="og:title" content="Œuvres originales — SebARTian Lecuze, peintre à l'huile">
+  <meta property="og:description" content="7 peintures à l'huile originales — nature et portraits. Chaque toile est une pièce unique.">
+  <meta property="og:image" content="asset/1782477208988.jpg">
+  <meta property="og:url" content="https://www.sebastianlecuze.art/works.html">
+  <title>Œuvres originales — SebARTian Lecuze</title>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "CollectionPage",
+    "name": "Œuvres originales — SebARTian Lecuze",
+    "description": "Collection de peintures à l'huile originales de Sebastien Lecuze, peintre à Lyon",
+    "url": "https://www.sebastianlecuze.art/works.html",
+    "author": { "@type": "Person", "name": "Sebastien Lecuze" }
+  }
+  </script>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ── Navigation ──────────────────────────────────────────────────────── -->
+  <nav class="site-nav" id="site-nav">
+    <a href="index.html" class="nav-logo">Seb<span>ART</span>ian Lecuze</a>
+
+    <ul class="nav-links">
+      <li><a href="works.html" class="active" data-key="nav_works">Œuvres</a></li>
+      <li><a href="commissions.html" data-key="nav_commissions">Commandes</a></li>
+      <li><a href="about.html" data-key="nav_about">À propos</a></li>
+      <li><a href="testimonials.html" data-key="nav_reviews">Avis</a></li>
+      <li><a href="contact.html" data-key="nav_contact">Contact</a></li>
+    </ul>
+
+    <div class="nav-right">
+      <div class="lang-toggle">
+        <button class="lang-btn active" data-lang="fr" onclick="applyLang('fr')">FR</button>
+        <span class="lang-sep">/</span>
+        <button class="lang-btn" data-lang="en" onclick="applyLang('en')">EN</button>
+      </div>
+    </div>
+
+    <button class="nav-hamburger" aria-label="Menu" id="hamburger">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- Mobile overlay -->
+  <div class="nav-overlay" id="nav-overlay">
+    <button class="nav-overlay-close" id="nav-overlay-close">&times;</button>
+    <a href="works.html" data-key="nav_works">Œuvres</a>
+    <a href="commissions.html" data-key="nav_commissions">Commandes</a>
+    <a href="about.html" data-key="nav_about">À propos</a>
+    <a href="testimonials.html" data-key="nav_reviews">Avis</a>
+    <a href="contact.html" data-key="nav_contact">Contact</a>
+    <div class="lang-toggle">
+      <button class="lang-btn active" data-lang="fr" onclick="applyLang('fr')">FR</button>
+      <span class="lang-sep">/</span>
+      <button class="lang-btn" data-lang="en" onclick="applyLang('en')">EN</button>
+    </div>
+  </div>
+
+  <!-- ── Page header ──────────────────────────────────────────────────────── -->
+  <header class="page-header">
+    <div class="reveal">
+      <span class="eyebrow" data-key="works_eyebrow">Collection</span>
+      <h1 data-key="works_title">Œuvres originales</h1>
+      <p data-key="works_subtitle">Chaque toile est une pièce unique. Huile sur toile, réalisme lisse, lumière souveraine.</p>
+    </div>
+  </header>
+
+  <!-- ── Filtres ────────────────────────────────────────────────────────── -->
+  <div class="filters">
+    <button class="filter-btn active" data-filter="all" data-key="filter_all">Tout</button>
+    <button class="filter-btn" data-filter="nature" data-key="filter_nature">Nature</button>
+    <button class="filter-btn" data-filter="portraits" data-key="filter_portraits">Portraits</button>
+  </div>
+
+  <!-- ── Grille des œuvres ─────────────────────────────────────────────── -->
+  <section class="works-section">
+    <div class="works-grid" id="works-grid">
+      <!-- Rempli dynamiquement par JS -->
+    </div>
+  </section>
+
+  <!-- ── Footer ────────────────────────────────────────────────────────── -->
+  <footer class="site-footer">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-logo">Seb<span>ART</span>ian Lecuze</div>
+        <p class="footer-tagline" data-key="footer_tagline">Peintre à l'huile · Lyon, France</p>
+        <a href="mailto:contact@sebastianlecuze.art" class="footer-email">contact@sebastianlecuze.art</a>
+      </div>
+      <div>
+        <p class="footer-nav-title" data-key="footer_nav_title">Navigation</p>
+        <ul class="footer-nav-list">
+          <li><a href="works.html" data-key="footer_works">Œuvres originales</a></li>
+          <li><a href="commissions.html" data-key="footer_commissions">Commandes privées</a></li>
+          <li><a href="about.html" data-key="footer_about">À propos</a></li>
+          <li><a href="testimonials.html" data-key="nav_reviews">Avis</a></li>
+          <li><a href="contact.html" data-key="footer_contact">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="footer-newsletter-title" data-key="footer_newsletter_title">Restez informé</p>
+        <p class="footer-newsletter-text" data-key="footer_newsletter_text">Nouvelles œuvres, disponibilités de commande — en avant-première.</p>
+        <form class="newsletter-form" onsubmit="return false;">
+          <input type="email" data-key-placeholder="footer_newsletter_placeholder" placeholder="Votre e-mail">
+          <button type="submit" data-key="footer_newsletter_btn">OK →</button>
+        </form>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span class="footer-copy" data-key="footer_copy">© 2025 SebARTian Lecuze — Tous droits réservés</span>
+      <div class="footer-socials">
+        <a href="#" aria-label="Instagram">Instagram</a>
+        <a href="#" aria-label="Facebook">Facebook</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="data/paintings.js"></script>
+  <script src="js/lang.js"></script>
+  <script src="js/main.js"></script>
+  <script>
+    // Render works grid on this page
+    (function () {
+      const grid = document.getElementById('works-grid');
+      if (!grid || typeof paintings === 'undefined') return;
+      const lang = localStorage.getItem('lang') || 'fr';
+      grid.innerHTML = paintings.map(p => {
+        const title     = lang === 'fr' ? p.title_fr  : p.title_en;
+        const medium    = lang === 'fr' ? p.medium_fr : p.medium_en;
+        const badgeLabel = p.status === 'disponible'
+          ? (lang === 'fr' ? 'Disponible' : 'Available')
+          : (lang === 'fr' ? 'Vendu'      : 'Sold');
+        const badgeClass = p.status === 'disponible' ? 'badge-available' : 'badge-sold';
+        const enquire    = lang === 'fr' ? 'Demander des informations' : 'Enquire';
+        return `
+        <div class="work-card reveal" data-category="${p.category}" style="transition:opacity .3s,transform .3s;">
+          <div class="work-card-img-wrap">
+            <img src="${p.img}" alt="${title}" loading="lazy">
+            <div class="work-card-overlay">
+              <span class="work-card-overlay-title">${title}</span>
+              <span class="work-card-overlay-meta">${medium} · ${p.dimensions}</span>
+            </div>
+            <span class="work-badge ${badgeClass}">${badgeLabel}</span>
+          </div>
+          <div class="work-card-body">
+            <h3 class="work-card-title">${title}</h3>
+            <a href="mailto:contact@sebastianlecuze.art?subject=${encodeURIComponent((lang === 'fr' ? 'Renseignements — ' : 'Enquiry — ') + title)}" class="btn btn-outline btn-sm">${enquire}</a>
+          </div>
+        </div>`;
+      }).join('');
+
+      if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+        const obs = new IntersectionObserver((entries) => {
+          entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('revealed'); obs.unobserve(e.target); } });
+        }, { threshold: 0.08 });
+        grid.querySelectorAll('.reveal').forEach(el => obs.observe(el));
+      } else {
+        grid.querySelectorAll('.reveal').forEach(el => el.classList.add('revealed'));
+      }
+    })();
+  </script>
+</body>
+</html>

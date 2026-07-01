@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="SebARTian Lecuze — Peintre à l'huile à Lyon. Peintures réalistes, nature et portraits. Commandes privées disponibles.">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="SebARTian Lecuze">
+  <meta property="og:title" content="SebARTian Lecuze — Peintre à l'huile, Lyon">
+  <meta property="og:description" content="Peintures à l'huile réalistes — nature et portraits. Chaque toile est un dialogue entre lumière, matière et émotion.">
+  <meta property="og:image" content="asset/1782477015212.jpg">
+  <meta property="og:url" content="https://www.sebastianlecuze.art/">
+
+  <title>SebARTian Lecuze — Peintre à l'huile, Lyon</title>
+
+  <!-- Schema.org — Artist -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Sebastien Lecuze",
+    "alternateName": "SebARTian Lecuze",
+    "jobTitle": "Peintre à l'huile",
+    "description": "Peintre à l'huile réaliste basé à Lyon, France. Spécialisé en peintures de nature et portraits.",
+    "url": "https://www.sebastianlecuze.art",
+    "email": "contact@sebastianlecuze.art",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Lyon",
+      "addressCountry": "FR"
+    },
+    "knowsAbout": ["Peinture à l'huile", "Portraits", "Paysages", "Réalisme"],
+    "sameAs": []
+  }
+  </script>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ── Navigation ──────────────────────────────────────────────────────── -->
+  <nav class="site-nav" id="site-nav">
+    <a href="index.html" class="nav-logo">Seb<span>ART</span>ian Lecuze</a>
+
+    <ul class="nav-links">
+      <li><a href="works.html" data-key="nav_works">Œuvres</a></li>
+      <li><a href="commissions.html" data-key="nav_commissions">Commandes</a></li>
+      <li><a href="about.html" data-key="nav_about">À propos</a></li>
+      <li><a href="testimonials.html" data-key="nav_reviews">Avis</a></li>
+      <li><a href="contact.html" data-key="nav_contact">Contact</a></li>
+    </ul>
+
+    <div class="nav-right">
+      <div class="lang-toggle">
+        <button class="lang-btn active" data-lang="fr" onclick="applyLang('fr')">FR</button>
+        <span class="lang-sep">/</span>
+        <button class="lang-btn" data-lang="en" onclick="applyLang('en')">EN</button>
+      </div>
+    </div>
+
+    <button class="nav-hamburger" aria-label="Menu" id="hamburger">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- Mobile overlay -->
+  <div class="nav-overlay" id="nav-overlay">
+    <button class="nav-overlay-close" id="nav-overlay-close">&times;</button>
+    <a href="works.html" data-key="nav_works">Œuvres</a>
+    <a href="commissions.html" data-key="nav_commissions">Commandes</a>
+    <a href="about.html" data-key="nav_about">À propos</a>
+    <a href="testimonials.html" data-key="nav_reviews">Avis</a>
+    <a href="contact.html" data-key="nav_contact">Contact</a>
+    <div class="lang-toggle">
+      <button class="lang-btn active" data-lang="fr" onclick="applyLang('fr')">FR</button>
+      <span class="lang-sep">/</span>
+      <button class="lang-btn" data-lang="en" onclick="applyLang('en')">EN</button>
+    </div>
+  </div>
+
+  <!-- ── Hero ────────────────────────────────────────────────────────────── -->
+  <section class="hero">
+    <div class="hero-bg">
+      <img src="asset/1782477208988.jpg" alt="Les Kata Tjuta — SebARTian Lecuze">
+      <div class="hero-bg-overlay"></div>
+    </div>
+    <div class="hero-content reveal">
+      <span class="eyebrow" data-key="hero_eyebrow">Peintre à l'huile · Lyon, France</span>
+      <h1 data-key="hero_title">La lumière, capturée à l'huile.</h1>
+      <p data-key="hero_subtitle">Peintures à l'huile réalistes — nature et portraits. Chaque toile est un dialogue entre lumière, matière et émotion.</p>
+      <div class="hero-ctas">
+        <a href="works.html" class="btn btn-primary" data-key="hero_cta">Découvrir les œuvres</a>
+        <a href="commissions.html" class="btn btn-outline" data-key="hero_cta_secondary">Commande privée</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Marquee ──────────────────────────────────────────────────────────── -->
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee-track">
+      <span>Nature</span><span class="dot">·</span>
+      <span>Lumière</span><span class="dot">·</span>
+      <span>Portrait</span><span class="dot">·</span>
+      <span>Contraste</span><span class="dot">·</span>
+      <span>Réalisme</span><span class="dot">·</span>
+      <span>Huile sur toile</span><span class="dot">·</span>
+      <span>Lyon</span><span class="dot">·</span>
+      <span>Émotion</span><span class="dot">·</span>
+      <!-- duplicate for seamless loop -->
+      <span>Nature</span><span class="dot">·</span>
+      <span>Lumière</span><span class="dot">·</span>
+      <span>Portrait</span><span class="dot">·</span>
+      <span>Contraste</span><span class="dot">·</span>
+      <span>Réalisme</span><span class="dot">·</span>
+      <span>Huile sur toile</span><span class="dot">·</span>
+      <span>Lyon</span><span class="dot">·</span>
+      <span>Émotion</span><span class="dot">·</span>
+    </div>
+  </div>
+
+  <!-- ── Œuvres en vedette ─────────────────────────────────────────────── -->
+  <section class="section-works">
+    <div class="section-header reveal">
+      <div>
+        <span class="eyebrow" data-key="featured_eyebrow">Sélection</span>
+        <h2 data-key="featured_title">Œuvres récentes</h2>
+      </div>
+      <a href="works.html" class="section-link" data-key="featured_link">Voir toute la collection</a>
+    </div>
+
+    <div class="works-grid" id="featured-grid">
+      <!-- filled by JS — featured 3 paintings -->
+    </div>
+  </section>
+
+  <!-- ── À propos ─────────────────────────────────────────────────────────── -->
+  <section class="section-about">
+    <div class="about-img-wrap reveal">
+      <!-- PLACEHOLDER · Photo de Sebastien en train de peindre — à fournir -->
+      <div class="artist-photo-placeholder">
+        <span class="ph-icon-lg">◻</span>
+        <span class="ph-title">Photo à fournir</span>
+        <span class="ph-desc">Sebastien en train de peindre — format portrait, lumière naturelle</span>
+      </div>
+    </div>
+    <div class="about-text reveal">
+      <span class="eyebrow" data-key="about_eyebrow">L'artiste</span>
+      <h2 data-key="about_title">Sebastien, là où la lumière naît.</h2>
+      <div class="divider-amber"></div>
+      <p data-key="about_text">Naturellement attiré par le dessin dès l'enfance, Sebastien s'est tourné vers la peinture à l'huile autour de ses 20 ans. Un medium qui s'est imposé comme une évidence pour transmettre la profondeur et la netteté au travers de son coup de pinceau très lisse.</p>
+      <a href="about.html" class="btn btn-outline mt-md" data-key="about_cta">En savoir plus</a>
+    </div>
+  </section>
+
+  <!-- ── Nature éditoriale ─────────────────────────────────────────────────── -->
+  <section class="section-nature-editorial">
+    <div class="nature-editorial-img">
+      <img src="asset/1782477015244.jpg" alt="Le Saule Pleureur — SebARTian Lecuze">
+    </div>
+    <div class="nature-editorial-text reveal">
+      <span class="eyebrow" data-key="about_eyebrow">L'artiste</span>
+      <h2 style="margin-bottom:1.5rem;" data-key="nature_editorial_title">La nature, chaque jour.</h2>
+      <blockquote>
+        <p data-key="nature_editorial_quote">Le besoin de se retrouver entouré de plantes est quotidien. Au milieu des plantes, et de la peinture, Sebastien se sent bien.</p>
+      </blockquote>
+      <a href="about.html" class="btn btn-outline" data-key="about_cta">En savoir plus</a>
+    </div>
+  </section>
+
+  <!-- ── Commandes ─────────────────────────────────────────────────────────── -->
+  <section class="section-commissions">
+    <div class="reveal">
+      <span class="comm-badge-open" data-key="comm_badge">Commandes ouvertes</span>
+      <span class="eyebrow" style="display:block;margin-top:1rem;" data-key="comm_eyebrow">Commandes privées</span>
+      <h2 data-key="comm_title">Un tableau peint pour vous.</h2>
+      <p data-key="comm_subtitle">Sebastien accepte un nombre limité de commandes chaque année. Portrait, paysage, animal — votre vision, sa maîtrise.</p>
+      <a href="commissions.html" class="btn btn-primary" data-key="comm_cta">Démarrer une conversation</a>
+    </div>
+  </section>
+
+  <!-- ── Testimonial ──────────────────────────────────────────────────────── -->
+  <div style="background:var(--charcoal);padding:var(--section-pad-v) var(--section-pad-h);">
+    <div class="section-testimonial reveal" style="padding:0;">
+      <p class="testimonial-quote" data-key="testimonial_quote">Sebastien a peint le portrait de ma mère. La ressemblance est troublante, mais c'est la lumière dans les yeux qui m'a fait pleurer. Un travail d'une sensibilité rare.</p>
+      <p class="testimonial-author" data-key="testimonial_author">Marie-Claire D.</p>
+      <p class="testimonial-context" data-key="testimonial_context">Portrait de commande, 2023</p>
+    </div>
+  </div>
+
+  <!-- ── Footer ───────────────────────────────────────────────────────────── -->
+  <footer class="site-footer">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-logo">Seb<span>ART</span>ian Lecuze</div>
+        <p class="footer-tagline" data-key="footer_tagline">Peintre à l'huile · Lyon, France</p>
+        <a href="mailto:contact@sebastianlecuze.art" class="footer-email">contact@sebastianlecuze.art</a>
+      </div>
+      <div>
+        <p class="footer-nav-title" data-key="footer_nav_title">Navigation</p>
+        <ul class="footer-nav-list">
+          <li><a href="works.html" data-key="footer_works">Œuvres originales</a></li>
+          <li><a href="commissions.html" data-key="footer_commissions">Commandes privées</a></li>
+          <li><a href="about.html" data-key="footer_about">À propos</a></li>
+          <li><a href="testimonials.html" data-key="nav_reviews">Avis</a></li>
+          <li><a href="contact.html" data-key="footer_contact">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="footer-newsletter-title" data-key="footer_newsletter_title">Restez informé</p>
+        <p class="footer-newsletter-text" data-key="footer_newsletter_text">Nouvelles œuvres, disponibilités de commande — en avant-première.</p>
+        <form class="newsletter-form" onsubmit="return false;">
+          <input type="email" data-key-placeholder="footer_newsletter_placeholder" placeholder="Votre e-mail">
+          <button type="submit" data-key="footer_newsletter_btn">OK →</button>
+        </form>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span class="footer-copy" data-key="footer_copy">© 2025 SebARTian Lecuze — Tous droits réservés</span>
+      <div class="footer-socials">
+        <a href="#" aria-label="Instagram">Instagram</a>
+        <a href="#" aria-label="Facebook">Facebook</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="data/paintings.js"></script>
+  <script src="js/lang.js"></script>
+  <script src="js/main.js"></script>
+  <script>
+    // Render 3 featured paintings on homepage
+    (function () {
+      const grid = document.getElementById('featured-grid');
+      if (!grid || typeof paintings === 'undefined') return;
+      const natureFirst = paintings.filter(p => p.category === 'nature');
+      const portraits   = paintings.filter(p => p.category === 'portraits');
+      const featured    = [...natureFirst, ...portraits].slice(0, 3);
+      const lang = localStorage.getItem('lang') || 'fr';
+      grid.innerHTML = featured.map(p => {
+        const title  = lang === 'fr' ? p.title_fr  : p.title_en;
+        const medium = lang === 'fr' ? p.medium_fr : p.medium_en;
+        const badgeLabel = p.status === 'disponible'
+          ? (lang === 'fr' ? 'Disponible' : 'Available')
+          : (lang === 'fr' ? 'Vendu' : 'Sold');
+        const badgeClass = p.status === 'disponible' ? 'badge-available' : 'badge-sold';
+        const enquire = lang === 'fr' ? 'Demander des informations' : 'Enquire';
+        return `
+        <div class="work-card reveal" data-category="${p.category}">
+          <div class="work-card-img-wrap">
+            <img src="${p.img}" alt="${title}" loading="lazy">
+            <div class="work-card-overlay">
+              <span class="work-card-overlay-title">${title}</span>
+              <span class="work-card-overlay-meta">${medium} · ${p.dimensions}</span>
+            </div>
+            <span class="work-badge ${badgeClass}">${badgeLabel}</span>
+          </div>
+          <div class="work-card-body">
+            <h3 class="work-card-title">${title}</h3>
+            <a href="mailto:contact@sebastianlecuze.art?subject=${encodeURIComponent((lang === 'fr' ? 'Renseignements — ' : 'Enquiry — ') + title)}" class="btn btn-outline btn-sm">${enquire}</a>
+          </div>
+        </div>`;
+      }).join('');
+      // Trigger reveal for dynamically added cards
+      if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+        const obs = new IntersectionObserver((entries) => {
+          entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('revealed'); obs.unobserve(e.target); } });
+        }, { threshold: 0.1 });
+        grid.querySelectorAll('.reveal').forEach(el => obs.observe(el));
+      }
+    })();
+  </script>
+</body>
+</html>

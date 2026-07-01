@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="SebARTian Lecuze — Contactez Sebastien Lecuze pour une commande privée, l'achat d'une œuvre ou toute question. Réponse sous 48h.">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="SebARTian Lecuze">
+  <meta property="og:title" content="Contact — SebARTian Lecuze, peintre à l'huile">
+  <meta property="og:description" content="Prenez contact avec Sebastien Lecuze pour une commande privée ou l'achat d'une œuvre. Réponse personnelle sous 48h.">
+  <meta property="og:image" content="asset/1782477015212.jpg">
+  <meta property="og:url" content="https://www.sebastianlecuze.art/contact.html">
+  <title>Contact — SebARTian Lecuze, peintre à l'huile</title>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ContactPage",
+    "name": "Contact — SebARTian Lecuze",
+    "description": "Formulaire de contact pour commandes privées et achats d'œuvres",
+    "url": "https://www.sebastianlecuze.art/contact.html",
+    "mainEntity": {
+      "@type": "Person",
+      "name": "Sebastien Lecuze",
+      "email": "contact@sebastianlecuze.art",
+      "address": { "@type": "PostalAddress", "addressLocality": "Lyon", "addressCountry": "FR" }
+    }
+  }
+  </script>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ── Navigation ──────────────────────────────────────────────────────── -->
+  <nav class="site-nav" id="site-nav">
+    <a href="index.html" class="nav-logo">Seb<span>ART</span>ian Lecuze</a>
+
+    <ul class="nav-links">
+      <li><a href="works.html" data-key="nav_works">Œuvres</a></li>
+      <li><a href="commissions.html" data-key="nav_commissions">Commandes</a></li>
+      <li><a href="about.html" data-key="nav_about">À propos</a></li>
+      <li><a href="testimonials.html" data-key="nav_reviews">Avis</a></li>
+      <li><a href="contact.html" class="active" data-key="nav_contact">Contact</a></li>
+    </ul>
+
+    <div class="nav-right">
+      <div class="lang-toggle">
+        <button class="lang-btn active" data-lang="fr" onclick="applyLang('fr')">FR</button>
+        <span class="lang-sep">/</span>
+        <button class="lang-btn" data-lang="en" onclick="applyLang('en')">EN</button>
+      </div>
+    </div>
+
+    <button class="nav-hamburger" aria-label="Menu" id="hamburger">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- Mobile overlay -->
+  <div class="nav-overlay" id="nav-overlay">
+    <button class="nav-overlay-close" id="nav-overlay-close">&times;</button>
+    <a href="works.html" data-key="nav_works">Œuvres</a>
+    <a href="commissions.html" data-key="nav_commissions">Commandes</a>
+    <a href="about.html" data-key="nav_about">À propos</a>
+    <a href="testimonials.html" data-key="nav_reviews">Avis</a>
+    <a href="contact.html" data-key="nav_contact">Contact</a>
+    <div class="lang-toggle">
+      <button class="lang-btn active" data-lang="fr" onclick="applyLang('fr')">FR</button>
+      <span class="lang-sep">/</span>
+      <button class="lang-btn" data-lang="en" onclick="applyLang('en')">EN</button>
+    </div>
+  </div>
+
+  <!-- ── Intro ──────────────────────────────────────────────────────────── -->
+  <section class="contact-intro">
+    <div class="reveal">
+      <span class="eyebrow" data-key="contact_eyebrow">Contact</span>
+      <h1 data-key="contact_title">Parlons de votre projet.</h1>
+      <p data-key="contact_subtitle">Une réponse personnelle sous 48 heures.</p>
+      <a href="mailto:contact@sebastianlecuze.art" class="contact-email-display">contact@sebastianlecuze.art</a>
+    </div>
+  </section>
+
+  <!-- ── Formulaire ────────────────────────────────────────────────────── -->
+  <section class="contact-form-section">
+    <div class="contact-form-wrap reveal">
+      <form action="mailto:contact@sebastianlecuze.art" method="post" enctype="text/plain">
+
+        <div class="form-group">
+          <label for="contact-name" data-key="contact_form_name">Votre nom</label>
+          <input type="text" id="contact-name" name="nom" required placeholder="Jean Dupont">
+        </div>
+
+        <div class="form-group">
+          <label for="contact-email" data-key="contact_form_email">Votre adresse e-mail</label>
+          <input type="email" id="contact-email" name="email" required placeholder="jean@exemple.fr">
+        </div>
+
+        <div class="form-group">
+          <label for="contact-subject" data-key="contact_form_subject">Sujet</label>
+          <select id="contact-subject" name="sujet"
+                  data-key-select="contact_subject_opt1,contact_subject_opt2,contact_subject_opt3">
+            <option value=""></option>
+            <option value="achat">Achat d'une œuvre</option>
+            <option value="commande">Commande privée</option>
+            <option value="autre">Autre</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="contact-message" data-key="contact_form_message">Votre message</label>
+          <textarea id="contact-message" name="message" required
+                    data-key-placeholder="contact_form_placeholder"
+                    placeholder="Décrivez votre projet, votre œuvre préférée, ou posez simplement une question…"></textarea>
+        </div>
+
+        <button type="submit" class="form-submit-btn" data-key="contact_send_btn">Envoyer</button>
+        <p class="form-note" data-key="contact_reply_note">Réponse sous 48h</p>
+
+      </form>
+    </div>
+  </section>
+
+  <!-- ── Footer ────────────────────────────────────────────────────────── -->
+  <footer class="site-footer">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-logo">Seb<span>ART</span>ian Lecuze</div>
+        <p class="footer-tagline" data-key="footer_tagline">Peintre à l'huile · Lyon, France</p>
+        <a href="mailto:contact@sebastianlecuze.art" class="footer-email">contact@sebastianlecuze.art</a>
+      </div>
+      <div>
+        <p class="footer-nav-title" data-key="footer_nav_title">Navigation</p>
+        <ul class="footer-nav-list">
+          <li><a href="works.html" data-key="footer_works">Œuvres originales</a></li>
+          <li><a href="commissions.html" data-key="footer_commissions">Commandes privées</a></li>
+          <li><a href="about.html" data-key="footer_about">À propos</a></li>
+          <li><a href="testimonials.html" data-key="nav_reviews">Avis</a></li>
+          <li><a href="contact.html" data-key="footer_contact">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="footer-newsletter-title" data-key="footer_newsletter_title">Restez informé</p>
+        <p class="footer-newsletter-text" data-key="footer_newsletter_text">Nouvelles œuvres, disponibilités de commande — en avant-première.</p>
+        <form class="newsletter-form" onsubmit="return false;">
+          <input type="email" data-key-placeholder="footer_newsletter_placeholder" placeholder="Votre e-mail">
+          <button type="submit" data-key="footer_newsletter_btn">OK →</button>
+        </form>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span class="footer-copy" data-key="footer_copy">© 2025 SebARTian Lecuze — Tous droits réservés</span>
+      <div class="footer-socials">
+        <a href="#" aria-label="Instagram">Instagram</a>
+        <a href="#" aria-label="Facebook">Facebook</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="data/paintings.js"></script>
+  <script src="js/lang.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
