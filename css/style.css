@@ -7,9 +7,9 @@
 
 /* ── Tokens ───────────────────────────────────────────────────────────────── */
 :root {
-  --charcoal:        #1B2B1B;
-  --charcoal-card:   #222E22;
-  --charcoal-raised: #2C3D2C;
+  --charcoal:        #123809;   /* vert forêt profond — choix client (palette, carré bas-gauche) */
+  --charcoal-card:   #1A4511;
+  --charcoal-raised: #235417;
   --cream:           #F5F2EC;
   --cream-muted:     #C8C4BA;
   --amber:           #7BAE7B;
@@ -140,8 +140,8 @@ h3 { font-size: clamp(1.2rem, 2.5vw, 1.6rem); }
 }
 
 .site-nav.scrolled {
-  background: rgba(28,28,28,.97);
-  border-bottom: 1px solid rgba(200,151,74,.12);
+  background: rgba(18,56,9,.97);
+  border-bottom: 1px solid rgba(123,174,123,.12);
 }
 
 .nav-logo {
@@ -279,13 +279,13 @@ h3 { font-size: clamp(1.2rem, 2.5vw, 1.6rem); }
     radial-gradient(ellipse at 65% 35%, rgba(74,120,74,.45) 0%, transparent 55%),
     radial-gradient(ellipse at 20% 75%, rgba(43,80,43,.5) 0%, transparent 50%),
     radial-gradient(ellipse at 85% 80%, rgba(30,60,30,.4) 0%, transparent 45%),
-    linear-gradient(160deg, #0D160D 0%, #1B2B1B 45%, #243424 100%);
+    linear-gradient(160deg, #081D04 0%, #123809 45%, #1A4511 100%);
 }
 
 .hero-bg-overlay {
   position: absolute;
   inset: 0;
-  background: linear-gradient(to top, rgba(28,28,28,.95) 30%, rgba(28,28,28,.2) 100%);
+  background: linear-gradient(to top, rgba(18,56,9,.95) 30%, rgba(18,56,9,.2) 100%);
 }
 
 .hero-content {
@@ -394,7 +394,7 @@ h3 { font-size: clamp(1.2rem, 2.5vw, 1.6rem); }
 .work-card-overlay {
   position: absolute;
   inset: 0;
-  background: rgba(28,28,28,.82);
+  background: rgba(18,56,9,.82);
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -474,7 +474,7 @@ h3 { font-size: clamp(1.2rem, 2.5vw, 1.6rem); }
   content: '';
   position: absolute;
   inset: -1rem 1rem 1rem -1rem;
-  border: 2px solid rgba(200,151,74,.3);
+  border: 2px solid rgba(123,174,123,.3);
   border-radius: var(--radius);
   z-index: 0;
 }
@@ -595,8 +595,8 @@ h3 { font-size: clamp(1.2rem, 2.5vw, 1.6rem); }
    FOOTER
    ═══════════════════════════════════════════════════════════════════════════ */
 .site-footer {
-  background: #111111;
-  border-top: 1px solid rgba(200,151,74,.12);
+  background: #0C2606;
+  border-top: 1px solid rgba(123,174,123,.12);
   padding: 4.5rem var(--section-pad-h) 2.5rem;
 }
 
@@ -655,7 +655,7 @@ h3 { font-size: clamp(1.2rem, 2.5vw, 1.6rem); }
 .newsletter-form input {
   flex: 1;
   background: var(--charcoal-raised);
-  border: 1px solid rgba(200,151,74,.2);
+  border: 1px solid rgba(123,174,123,.2);
   border-right: none;
   color: var(--cream);
   font-family: var(--font-body);
@@ -686,7 +686,7 @@ h3 { font-size: clamp(1.2rem, 2.5vw, 1.6rem); }
   flex-wrap: wrap;
   gap: 1rem;
   padding-top: 2rem;
-  border-top: 1px solid rgba(200,151,74,.08);
+  border-top: 1px solid rgba(123,174,123,.08);
 }
 
 .footer-copy { font-size: .78rem; color: var(--muted); }
@@ -826,7 +826,7 @@ h3 { font-size: clamp(1.2rem, 2.5vw, 1.6rem); }
 .faq-list { max-width: 680px; margin: 0 auto; }
 
 .faq-item {
-  border-bottom: 1px solid rgba(200,151,74,.12);
+  border-bottom: 1px solid rgba(123,174,123,.12);
 }
 .faq-question {
   display: flex;
@@ -848,7 +848,7 @@ h3 { font-size: clamp(1.2rem, 2.5vw, 1.6rem); }
   flex-shrink: 0;
   width: 20px;
   height: 20px;
-  border: 1px solid rgba(200,151,74,.4);
+  border: 1px solid rgba(123,174,123,.4);
   border-radius: 50%;
   display: flex;
   align-items: center;
@@ -898,7 +898,7 @@ h3 { font-size: clamp(1.2rem, 2.5vw, 1.6rem); }
 .about-hero-overlay {
   position: absolute;
   inset: 0;
-  background: linear-gradient(to top, rgba(36,36,36,.98) 35%, rgba(36,36,36,.4) 100%);
+  background: linear-gradient(to top, rgba(18,56,9,.98) 35%, rgba(18,56,9,.4) 100%);
 }
 
 .about-hero-content { position: relative; z-index: 1; }
@@ -929,7 +929,7 @@ h3 { font-size: clamp(1.2rem, 2.5vw, 1.6rem); }
   content: '';
   position: absolute;
   inset: -1rem 1rem 1rem -1rem;
-  border: 2px solid rgba(200,151,74,.3);
+  border: 2px solid rgba(123,174,123,.3);
   border-radius: var(--radius);
   z-index: 0;
 }
@@ -948,7 +948,7 @@ h3 { font-size: clamp(1.2rem, 2.5vw, 1.6rem); }
 blockquote {
   border-left: 3px solid var(--amber);
   padding: 1.5rem 2rem;
-  background: rgba(200,151,74,.05);
+  background: rgba(123,174,123,.05);
   border-radius: 0 var(--radius) var(--radius) 0;
   margin-bottom: 1.25rem;
 }
@@ -983,7 +983,7 @@ blockquote p {
   padding: 2.5rem;
   background: var(--charcoal-card);
   border-radius: var(--radius);
-  border-top: 2px solid rgba(200,151,74,.2);
+  border-top: 2px solid rgba(123,174,123,.2);
 }
 .pillar-num {
   font-family: var(--font-display);
@@ -1052,7 +1052,7 @@ blockquote p {
 .form-group textarea {
   width: 100%;
   background: var(--charcoal-raised);
-  border: 1px solid rgba(200,151,74,.15);
+  border: 1px solid rgba(123,174,123,.15);
   color: var(--cream);
   font-family: var(--font-body);
   font-size: .95rem;
@@ -1128,7 +1128,7 @@ blockquote p {
 .photo-strip-placeholder {
   aspect-ratio: 4/3;
   background: var(--charcoal-raised);
-  border: 1px dashed rgba(200,151,74,.35);
+  border: 1px dashed rgba(123,174,123,.35);
   border-radius: 2px;
   display: flex;
   flex-direction: column;
@@ -1162,7 +1162,7 @@ blockquote p {
   width: 100%;
   aspect-ratio: 3/4;
   background: var(--charcoal-raised);
-  border: 2px dashed rgba(200,151,74,.35);
+  border: 2px dashed rgba(123,174,123,.35);
   border-radius: var(--radius);
   display: flex;
   flex-direction: column;
@@ -1211,7 +1211,7 @@ blockquote p {
   font-weight: 500;
   letter-spacing: .25em;
   text-transform: uppercase;
-  color: rgba(200,151,74,.4);
+  color: rgba(123,174,123,.4);
   text-align: center;
 }
 
@@ -1246,7 +1246,7 @@ blockquote p {
   display: flex;
   flex-direction: column;
   gap: 1.5rem;
-  border-top: 2px solid rgba(200,151,74,.2);
+  border-top: 2px solid rgba(123,174,123,.2);
 }
 
 .review-stars {
@@ -1284,6 +1284,41 @@ blockquote p {
 .review-author-context {
   font-size: .75rem;
   color: var(--muted);
+}
+
+/* Carte avis en attente — pas de faux témoignages */
+.review-card-placeholder {
+  background: transparent;
+  border: 1px dashed rgba(123,174,123,.35);
+  border-top: 2px solid rgba(123,174,123,.2);
+  border-radius: var(--radius);
+  padding: 2.5rem 2rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: .75rem;
+  text-align: center;
+  min-height: 220px;
+}
+.review-card-placeholder .ph-icon-lg {
+  font-size: 1.6rem;
+  opacity: .3;
+  line-height: 1;
+}
+.review-card-placeholder .ph-title {
+  font-size: .7rem;
+  font-weight: 500;
+  letter-spacing: .2em;
+  text-transform: uppercase;
+  color: var(--amber);
+  opacity: .8;
+}
+.review-card-placeholder .ph-desc {
+  font-size: .8rem;
+  color: var(--muted);
+  max-width: 220px;
+  line-height: 1.5;
 }
 
 /* CTA invite */

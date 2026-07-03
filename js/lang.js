@@ -34,10 +34,10 @@ const translations = {
     comm_badge: "Commandes ouvertes",
     comm_cta: "Démarrer une conversation",
 
-    // INDEX — Testimonial
-    testimonial_quote: "Sebastien a peint le portrait de ma mère. La ressemblance est troublante, mais c'est la lumière dans les yeux qui m'a fait pleurer. Un travail d'une sensibilité rare.",
-    testimonial_author: "Marie-Claire D.",
-    testimonial_context: "Portrait de commande, 2023",
+    // INDEX — Citation de l'artiste (témoignages clients réels à venir)
+    testimonial_quote: "Plus le défi du portrait à réaliser est ambitieux, plus j'ai envie de me donner ! La difficulté ne me fait pas peur, bien au contraire, elle m'attire !",
+    testimonial_author: "Sebastien Lecuze",
+    testimonial_context: "L'artiste — à propos des portraits",
 
     // WORKS
     works_eyebrow: "Collection",
@@ -127,15 +127,8 @@ const translations = {
     reviews_cta_title: "Vous possédez une toile de Sebastien ?",
     reviews_cta_text: "Partagez votre expérience par e-mail — votre témoignage sera affiché ici.",
     reviews_cta_btn: "Envoyer mon témoignage",
-    review1_quote: "Sebastien a peint le portrait de ma mère. La ressemblance est troublante, mais c'est la lumière dans les yeux qui m'a fait pleurer. Un travail d'une sensibilité rare.",
-    review1_author: "Marie-Claire D.",
-    review1_context: "Portrait de commande, 2023",
-    review2_quote: "J'avais commandé un tableau de notre maison de famille pour l'offrir à mes parents. Le résultat a dépassé toutes mes espérances. Sebastien a su capturer l'âme du lieu.",
-    review2_author: "Thomas R.",
-    review2_context: "Commande privée — paysage, 2023",
-    review3_quote: "La tortue de mer trône dans notre salon depuis six mois. Chaque visiteur s'arrête devant elle. C'est exactement l'effet qu'on cherchait.",
-    review3_author: "Léa & Marc B.",
-    review3_context: "Achat — La Tortue de Mer, 2022",
+    reviews_ph_title: "Témoignage à venir",
+    reviews_ph_desc: "Cet espace accueillera les avis des collectionneurs de Sebastien.",
 
     // FOOTER
     footer_tagline: "Peintre à l'huile · Lyon, France",
@@ -148,7 +141,7 @@ const translations = {
     footer_newsletter_text: "Nouvelles œuvres, disponibilités de commande — en avant-première.",
     footer_newsletter_placeholder: "Votre e-mail",
     footer_newsletter_btn: "OK →",
-    footer_copy: "© 2025 SebARTian Lecuze — Tous droits réservés",
+    footer_copy: "© 2026 SebARTian Lecuze — Tous droits réservés",
   },
   en: {
     // NAV
@@ -185,10 +178,10 @@ const translations = {
     comm_badge: "Commissions open",
     comm_cta: "Start a conversation",
 
-    // INDEX — Testimonial
-    testimonial_quote: "Sebastien painted my mother's portrait. The likeness is striking, but it was the light in her eyes that made me cry. A work of rare sensitivity.",
-    testimonial_author: "Marie-Claire D.",
-    testimonial_context: "Commission portrait, 2023",
+    // INDEX — Artist quote (real client testimonials to come)
+    testimonial_quote: "The more ambitious the portrait, the more I want to give everything. Difficulty doesn't scare me — quite the opposite, it draws me in!",
+    testimonial_author: "Sebastien Lecuze",
+    testimonial_context: "The artist — on portraits",
 
     // WORKS
     works_eyebrow: "Collection",
@@ -278,15 +271,8 @@ const translations = {
     reviews_cta_title: "Do you own one of Sebastien's works?",
     reviews_cta_text: "Share your experience by email — your testimonial will be featured here.",
     reviews_cta_btn: "Send my review",
-    review1_quote: "Sebastien painted my mother's portrait. The likeness is striking, but it was the light in her eyes that made me cry. A work of rare sensitivity.",
-    review1_author: "Marie-Claire D.",
-    review1_context: "Commission portrait, 2023",
-    review2_quote: "I had commissioned a painting of our family home as a gift for my parents. The result exceeded all expectations. Sebastien captured the soul of the place.",
-    review2_author: "Thomas R.",
-    review2_context: "Private commission — landscape, 2023",
-    review3_quote: "The sea turtle has been in our living room for six months. Every visitor stops in front of it. That's exactly the effect we were looking for.",
-    review3_author: "Léa & Marc B.",
-    review3_context: "Purchase — The Sea Turtle, 2022",
+    reviews_ph_title: "Review coming soon",
+    reviews_ph_desc: "This space will feature reviews from Sebastien's collectors.",
 
     // FOOTER
     footer_tagline: "Oil painter · Lyon, France",
@@ -299,7 +285,7 @@ const translations = {
     footer_newsletter_text: "New works, commission availability — first to know.",
     footer_newsletter_placeholder: "Your email",
     footer_newsletter_btn: "OK →",
-    footer_copy: "© 2025 SebARTian Lecuze — All rights reserved",
+    footer_copy: "© 2026 SebARTian Lecuze — All rights reserved",
   }
 };
 
@@ -308,6 +294,7 @@ let currentLang = localStorage.getItem('lang') || 'fr';
 function applyLang(lang) {
   currentLang = lang;
   localStorage.setItem('lang', lang);
+  document.documentElement.lang = lang;
 
   document.querySelectorAll('[data-key]').forEach(el => {
     const key = el.dataset.key;
@@ -337,6 +324,10 @@ function applyLang(lang) {
       if (key && translations[lang][key]) opt.textContent = translations[lang][key];
     });
   });
+
+  // Re-render les grilles d'œuvres (cartes générées en JS)
+  if (typeof renderFeaturedGrid === 'function') renderFeaturedGrid();
+  if (typeof renderWorksGrid === 'function') renderWorksGrid();
 }
 
 document.addEventListener('DOMContentLoaded', () => applyLang(currentLang));

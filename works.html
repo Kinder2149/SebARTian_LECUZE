@@ -7,9 +7,9 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="SebARTian Lecuze">
   <meta property="og:title" content="Œuvres originales — SebARTian Lecuze, peintre à l'huile">
-  <meta property="og:description" content="7 peintures à l'huile originales — nature et portraits. Chaque toile est une pièce unique.">
-  <meta property="og:image" content="asset/1782477208988.jpg">
-  <meta property="og:url" content="https://www.sebastianlecuze.art/works.html">
+  <meta property="og:description" content="8 peintures à l'huile originales — nature et portraits. Chaque toile est une pièce unique.">
+  <meta property="og:image" content="https://www.sebastienlecuze.art/asset/1782477208988.jpg">
+  <meta property="og:url" content="https://www.sebastienlecuze.art/works.html">
   <title>Œuvres originales — SebARTian Lecuze</title>
   <script type="application/ld+json">
   {
@@ -17,10 +17,11 @@
     "@type": "CollectionPage",
     "name": "Œuvres originales — SebARTian Lecuze",
     "description": "Collection de peintures à l'huile originales de Sebastien Lecuze, peintre à Lyon",
-    "url": "https://www.sebastianlecuze.art/works.html",
+    "url": "https://www.sebastienlecuze.art/works.html",
     "author": { "@type": "Person", "name": "Sebastien Lecuze" }
   }
   </script>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23123809'/%3E%3Ctext x='32' y='45' font-family='Georgia,serif' font-size='38' fill='%23F5F2EC' text-anchor='middle'%3ES%3C/text%3E%3C/svg%3E">
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
@@ -94,7 +95,7 @@
       <div>
         <div class="footer-logo">Seb<span>ART</span>ian Lecuze</div>
         <p class="footer-tagline" data-key="footer_tagline">Peintre à l'huile · Lyon, France</p>
-        <a href="mailto:contact@sebastianlecuze.art" class="footer-email">contact@sebastianlecuze.art</a>
+        <a href="mailto:contact@sebastienlecuze.art" class="footer-email">contact@sebastienlecuze.art</a>
       </div>
       <div>
         <p class="footer-nav-title" data-key="footer_nav_title">Navigation</p>
@@ -109,64 +110,19 @@
       <div>
         <p class="footer-newsletter-title" data-key="footer_newsletter_title">Restez informé</p>
         <p class="footer-newsletter-text" data-key="footer_newsletter_text">Nouvelles œuvres, disponibilités de commande — en avant-première.</p>
-        <form class="newsletter-form" onsubmit="return false;">
+        <form class="newsletter-form">
           <input type="email" data-key-placeholder="footer_newsletter_placeholder" placeholder="Votre e-mail">
           <button type="submit" data-key="footer_newsletter_btn">OK →</button>
         </form>
       </div>
     </div>
     <div class="footer-bottom">
-      <span class="footer-copy" data-key="footer_copy">© 2025 SebARTian Lecuze — Tous droits réservés</span>
-      <div class="footer-socials">
-        <a href="#" aria-label="Instagram">Instagram</a>
-        <a href="#" aria-label="Facebook">Facebook</a>
-      </div>
+      <span class="footer-copy" data-key="footer_copy">© 2026 SebARTian Lecuze — Tous droits réservés</span>
     </div>
   </footer>
 
   <script src="data/paintings.js"></script>
   <script src="js/lang.js"></script>
   <script src="js/main.js"></script>
-  <script>
-    // Render works grid on this page
-    (function () {
-      const grid = document.getElementById('works-grid');
-      if (!grid || typeof paintings === 'undefined') return;
-      const lang = localStorage.getItem('lang') || 'fr';
-      grid.innerHTML = paintings.map(p => {
-        const title     = lang === 'fr' ? p.title_fr  : p.title_en;
-        const medium    = lang === 'fr' ? p.medium_fr : p.medium_en;
-        const badgeLabel = p.status === 'disponible'
-          ? (lang === 'fr' ? 'Disponible' : 'Available')
-          : (lang === 'fr' ? 'Vendu'      : 'Sold');
-        const badgeClass = p.status === 'disponible' ? 'badge-available' : 'badge-sold';
-        const enquire    = lang === 'fr' ? 'Demander des informations' : 'Enquire';
-        return `
-        <div class="work-card reveal" data-category="${p.category}" style="transition:opacity .3s,transform .3s;">
-          <div class="work-card-img-wrap">
-            <img src="${p.img}" alt="${title}" loading="lazy">
-            <div class="work-card-overlay">
-              <span class="work-card-overlay-title">${title}</span>
-              <span class="work-card-overlay-meta">${medium} · ${p.dimensions}</span>
-            </div>
-            <span class="work-badge ${badgeClass}">${badgeLabel}</span>
-          </div>
-          <div class="work-card-body">
-            <h3 class="work-card-title">${title}</h3>
-            <a href="mailto:contact@sebastianlecuze.art?subject=${encodeURIComponent((lang === 'fr' ? 'Renseignements — ' : 'Enquiry — ') + title)}" class="btn btn-outline btn-sm">${enquire}</a>
-          </div>
-        </div>`;
-      }).join('');
-
-      if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-        const obs = new IntersectionObserver((entries) => {
-          entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('revealed'); obs.unobserve(e.target); } });
-        }, { threshold: 0.08 });
-        grid.querySelectorAll('.reveal').forEach(el => obs.observe(el));
-      } else {
-        grid.querySelectorAll('.reveal').forEach(el => el.classList.add('revealed'));
-      }
-    })();
-  </script>
 </body>
 </html>

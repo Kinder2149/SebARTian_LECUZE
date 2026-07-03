@@ -1,5 +1,14 @@
 # Changelog — SebARTian Lecuze
 
+## Session 5 — 3 juillet 2026 (audit + corrections)
+- **Bug accueil** : `renderWorksGrid()` (main.js) écrasait la grille vedette de `index.html` (8 tableaux + 24 placeholders au lieu des 3 œuvres). Renderers unifiés dans `js/main.js` (`renderFeaturedGrid` → `#featured-grid`, `renderWorksGrid` → `#works-grid`), scripts inline dupliqués supprimés de `index.html` et `works.html`
+- **Bug i18n** : le toggle FR/EN ne re-rendait pas les cartes générées en JS — `applyLang()` re-déclenche désormais les deux grilles et met à jour `<html lang>`
+- **Palette** : migration terminée — 15 `rgba(200,151,74,…)` (ambre) → vert sauge, 4 `rgba(28,28,28 / 36,36,36,…)` → vert charcoal, footer `#111111` → `#0C2606`. Tokens `:root` calés sur le vert choisi par le client : `--charcoal: #123809` (échantillonné sur sa palette, carré bas-gauche)
+- **Hero** : photo de la serre du Parc de la Tête d'Or intégrée (`asset/serre-tete-dor.jpg`, recadrée/compressée depuis la livraison client)
+- **Faux avis supprimés** : les 3 témoignages inventés (dont un contredisant le statut "Disponible" de la Tortue de mer) remplacés par des placeholders "Témoignage à venir" ; la citation de l'accueil remplacée par la vraie citation de Sebastien sur les portraits
+- **Formulaires** : contact passé de `action="mailto:" method="post"` (non fiable) à un mailto construit en JS ; newsletter branchée sur un mailto d'inscription
+- **Divers** : domaine/email `sebastianlecuze.art` → `sebastienlecuze.art`, © 2026, og:description works "7"→"8 peintures", `og:image` en URL absolues, favicon SVG ajouté, liens sociaux factices retirés, `.gitignore` créé (`graphify-out/`, `.claude/`)
+
 ## Session 4 — Juillet 2026
 - `data/paintings.js` réécrit intégralement : mapping image→tableau corrigé, 8ème tableau ajouté (Portrait — Mère et enfant, `1782477015170.jpg`)
 - Tableau 7 identifié comme "Dualité" (portrait), pas Kata Tjuta — image `1782477208988.jpg` déplacée vers id:1
