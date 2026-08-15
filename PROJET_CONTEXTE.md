@@ -11,28 +11,34 @@ Site stratégique (pas un simple portfolio) — établir la confiance, guider ve
 jasmineveronique.art — Structure entonnoir : Accueil → Œuvres → Commandes → Contact
 
 ## 4. Design system (figé)
-- Fond : `#1C1C1C` / `#242424` / `#2E2E2E`
-- Texte : `#F5F0E8` (cream) / `#C4BDB0` (muted)
-- Accent : `#C8974A` (amber) / `#D4A862` (amber-light)
-- Tertiaire : `#8A8076` (muted)
-- Titres : Playfair Display (400, 600, italic)
-- Corps : DM Sans (300, 400, 500)
-- Padding desktop : `7rem 4.5rem` / mobile ≤960px : `5rem 2rem`
-- Zéro fond blanc, zéro animation complexe
+- Fond : `#123809` (vert forêt, couleur principale — choix client) / `#1C1A16` / `#26221C` (fonds intermédiaires neutres)
+- Texte : `#F5F2EC` (cream) / `#C8C4BA` (cream-muted)
+- Secondaire : blanc (`--amber` = `#F5F2EC`) — **pas de couleur non-verte imposée** : le site est volontairement réduit à vert + blanc, décision client explicite
+- Tertiaire : `#7A8C7A` (muted)
+- Titres : Playfair Display (400, italic) — Corps : DM Sans (300, 400, 500)
+- Style plat/minimaliste : rayons de coin discrets (2px), pas d'ombres portées, boutons en liens soulignés plutôt qu'en pilules pleines
+- Padding desktop : `9rem 6rem` / mobile ≤960px : `5rem 2rem`
+- Zéro fond blanc plein, zéro animation complexe
 
 ## 5. Structure du projet
 ```
-css/style.css          → design system complet
-js/lang.js             → système bilingue FR/EN (data-key)
-js/main.js             → nav scroll, filtres galerie, scroll reveal, FAQ accordéon, marquee
-data/paintings.js      → 7 tableaux (objets JS)
-asset/                 → 8 photos JPG des tableaux
-index.html             → page d'accueil VALIDÉE — ne pas modifier le contenu visible
-works.html             → galerie complète avec filtres (tout / nature / portraits)
-commissions.html       → page commandes (marquee + hero + rareté + process 4 étapes + CTA + FAQ)
-about.html             → biographie + portraits + 3 piliers + CTA
-contact.html           → formulaire mailto (V1 sans backend)
+index.html              → redirection immédiate vers univers/index.html (point d'entrée du site)
+univers/                → page d'introduction scrollytelling — intégrée au parcours (plus un prototype)
+  index.html
+  css/style.css         → design system propre à l'intro, tokens synchronisés avec css/style.css racine
+  js/lang.js, js/main.js
+accueil.html            → page d'accueil réelle du site (nav "Accueil", ex-index.html)
+works.html               → galerie (filtres Tout/Nature/Portraits/Animaux, œuvre en avant, grille 3/ligne)
+painting.html            → fiche tableau générique, pilotée par ?slug=... (data/paintings.js)
+about.html               → page "En savoir +", 3 blocs alternés photo/texte
+contact.html              → formulaire mailto (V1 sans backend)
+css/style.css             → design system complet du site principal (hors univers/)
+js/lang.js                → système bilingue FR/EN (data-key)
+js/main.js                → nav scroll, filtres galerie, lightbox, flip tableau, reveal, formulaires
+data/paintings.js         → tableaux (objets JS) — titres/catégories/prix actuellement en placeholder, à confirmer avec le client
+asset/                    → photos (œuvres + photos de l'artiste)
 ```
+Parcours utilisateur : `index.html` → `univers/` (intro) → CTA → `accueil.html` → navigation classique (Galerie / En savoir + / Contact).
 
 ## 6. Contraintes V1
 - ❌ Paiement intégré
@@ -66,3 +72,14 @@ contact.html           → formulaire mailto (V1 sans backend)
 ### Session 4 — Juillet 2026
 **Réalisé** : `data/paintings.js` réécrit intégralement avec le mapping image→tableau correct (identifications visuelles confirmées par le client). 8ème tableau "Portrait — Mère et enfant" (`1782477015170.jpg`) ajouté — le tableau orphelin signalé en session 1 est désormais référencé. Hero et section éditoriale `index.html` corrigés avec les bonnes images (Kata Tjuta et Saule Pleureur). Les filtres Nature/Portraits sur `works.html` sont désormais exacts.
 **À faire** : Remplacer le hero par la photo serre Tête d'Or dès livraison. Confirmer les dimensions de "Portrait — Mère et enfant".
+
+## 9. Session 6 — Août 2026 : refonte architecture + palette
+**Réalisé :** Refonte complète demandée par le client — nouvelle nav à 4 onglets (Accueil/Galerie/En savoir+/Contact), suppression de `commissions.html` et `testimonials.html`. Nouvelle page `painting.html` générique (fiche tableau par `?slug=`, flip CSS, profils multiples, lightbox galerie). Page `about.html` reconstruite en 3 blocs alternés photo/texte, textes à la première personne. Palette clarifiée : le vert forêt `#123809` reste l'unique couleur principale, la couleur secondaire est désormais le blanc (plus aucune autre teinte, décision client explicite après plusieurs itérations ratées sur une couleur secondaire colorée). Page d'introduction `univers/` (scrollytelling, précédemment un prototype orphelin) intégrée comme point d'entrée officiel du parcours : `index.html` redirige vers `univers/index.html`, l'ancienne page d'accueil renommée `accueil.html`. Nettoyage : ~600 lignes de CSS mort supprimées, 3 `og:image` cassées corrigées, tokens de couleur de `univers/css/style.css` synchronisés avec le style principal.
+
+**À faire (backlog agrégé) :**
+1. Vrai email du client à câbler (remplace `contact@sebastienlecuze.art` dans `main.js` + HTML).
+2. Photos et textes définitifs — actuellement placeholders signalés par un badge "Texte temporaire" sur `accueil.html`/`about.html`, et titres/catégories/prix `[à confirmer]` dans `data/paintings.js` (le mapping image→tableau a été refait sur de nouveaux fichiers photo, aucune identification client encore confirmée).
+3. Descriptions, mots de l'artiste et prix par tableau à rédiger (`painting.html`, actuellement placeholders génériques dans `paintings.js`).
+4. SEO EN réel (pages statiques + hreflang) — prévu en V2, pas fait.
+5. Liens Instagram/Facebook réels si le client en a.
+6. Pas de `graphify-out/` — non initialisé ; à considérer si le projet grossit encore.

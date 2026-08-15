@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SebARTian Lecuze — L'Univers</title>
+<meta name="description" content="Une exploration visuelle de l'œuvre de Sebastien Lecuze, peintre de la nature.">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <div class="grain-overlay" aria-hidden="true"></div>
+
+  <div class="lang-switch">
+    <button class="lang-btn active" data-lang="fr" onclick="applyLang('fr')">FR</button>
+    <span class="lang-sep">/</span>
+    <button class="lang-btn" data-lang="en" onclick="applyLang('en')">EN</button>
+  </div>
+
+  <div class="intro-hint" id="introHint">
+    <span class="intro-hint-line"></span>
+    <span class="intro-hint-text" data-key="hint_text">Faites défiler</span>
+  </div>
+
+  <nav class="scene-dots" id="sceneDots" aria-hidden="true">
+    <span class="dot" data-index="0"></span>
+    <span class="dot" data-index="1"></span>
+    <span class="dot" data-index="2"></span>
+    <span class="dot" data-index="3"></span>
+    <span class="dot" data-index="4"></span>
+    <span class="dot" data-index="5"></span>
+    <span class="dot" data-index="6"></span>
+    <span class="dot" data-index="7"></span>
+    <span class="dot" data-index="8"></span>
+    <span class="dot" data-index="9"></span>
+    <span class="dot" data-index="10"></span>
+    <span class="dot" data-index="11"></span>
+  </nav>
+
+  <main class="scroller" id="scroller">
+
+    <section class="scene" data-scene="0">
+      <div class="scene-bg-layer"><div class="scene-bg" style="background-image:url('../asset/montagne.jpg')"></div></div>
+      <div class="scene-veil"></div>
+      <div class="scene-content">
+        <p class="scene-eyebrow" data-key="s0_eyebrow">Chapitre I — Nature</p>
+        <h1 class="scene-title" data-key-html="s0_title">L'immensité<br>avant le geste</h1>
+        <p class="scene-text" data-key="s0_text">Avant chaque toile, il y a un lieu que l'on regarde longtemps.</p>
+      </div>
+    </section>
+
+    <section class="scene" data-scene="1">
+      <div class="scene-bg-layer"><div class="scene-bg" style="background-image:url('../asset/Arbre.jpg')"></div></div>
+      <div class="scene-veil"></div>
+      <div class="scene-content">
+        <p class="scene-eyebrow" data-key="s1_eyebrow">II</p>
+        <h1 class="scene-title" data-key-html="s1_title">La lumière<br>qui traverse</h1>
+        <p class="scene-text" data-key="s1_text">Le pinceau ne peint pas l'arbre — il peint ce que la lumière lui fait.</p>
+      </div>
+    </section>
+
+    <section class="scene" data-scene="2">
+      <div class="scene-bg-layer"><div class="scene-bg" style="background-image:url('../asset/tortue.jpg')"></div></div>
+      <div class="scene-veil"></div>
+      <div class="scene-content">
+        <p class="scene-eyebrow" data-key="s2_eyebrow">III</p>
+        <h1 class="scene-title" data-key-html="s2_title">Le temps<br>ralenti</h1>
+        <p class="scene-text" data-key="s2_text">Certaines créatures nous rappellent qu'il n'y a rien à presser.</p>
+      </div>
+    </section>
+
+    <section class="scene" data-scene="3">
+      <div class="scene-bg-layer"><div class="scene-bg" style="background-image:url('../asset/plongé.jpg')"></div></div>
+      <div class="scene-veil"></div>
+      <div class="scene-content">
+        <p class="scene-eyebrow" data-key="s3_eyebrow">IV</p>
+        <h1 class="scene-title" data-key-html="s3_title">L'instant<br>suspendu</h1>
+        <p class="scene-text" data-key="s3_text">Sous la surface, un silence que seule la peinture peut rendre.</p>
+      </div>
+    </section>
+
+    <section class="scene scene-separator" data-scene="4">
+      <div class="scene-content">
+        <p class="separator-num">I</p>
+        <span class="separator-line"></span>
+        <p class="scene-eyebrow" data-key="sep1_label">Fin du chapitre I</p>
+      </div>
+    </section>
+
+    <section class="scene scene-divider" data-scene="5">
+      <div class="divider-photo" style="background-image:url('../asset/peintre.jpg')"></div>
+      <div class="divider-panel">
+        <div class="scene-content">
+          <p class="scene-eyebrow" data-key="div_eyebrow">Entre deux chapitres</p>
+          <h1 class="scene-title" data-key-html="div_title">L'homme<br>derrière la toile</h1>
+          <p class="scene-text" data-key="div_text">Sebastien peint depuis toujours ce qui l'entoure — la nature d'abord, puis ceux qu'il aime. Ce deuxième chapitre est un peu plus intime.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="scene scene-separator" data-scene="6">
+      <div class="scene-content">
+        <p class="separator-num">II</p>
+        <span class="separator-line"></span>
+        <p class="scene-eyebrow" data-key="sep2_label">Chapitre II — Portraits</p>
+      </div>
+    </section>
+
+    <section class="scene" data-scene="7">
+      <div class="scene-bg-layer"><div class="scene-bg" style="background-image:url('../asset/femme du désert.jpg')"></div></div>
+      <div class="scene-veil"></div>
+      <div class="scene-content">
+        <p class="scene-eyebrow" data-key="s4_eyebrow">Chapitre II — Portraits</p>
+        <h1 class="scene-title" data-key-html="s4_title">Un visage<br>dans l'immensité</h1>
+        <p class="scene-text" data-key="s4_text">Le paysage se referme, et quelqu'un nous regarde.</p>
+      </div>
+    </section>
+
+    <section class="scene" data-scene="8">
+      <div class="scene-bg-layer"><div class="scene-bg" style="background-image:url('../asset/mamie.jpg')"></div></div>
+      <div class="scene-veil"></div>
+      <div class="scene-content">
+        <p class="scene-eyebrow" data-key="s5_eyebrow">VII</p>
+        <h1 class="scene-title" data-key-html="s5_title">Ce que le temps<br>sculpte</h1>
+        <p class="scene-text" data-key="s5_text">Chaque ride est une lumière que le pinceau refuse d'effacer.</p>
+      </div>
+    </section>
+
+    <section class="scene" data-scene="9">
+      <div class="scene-bg-layer"><div class="scene-bg" style="background-image:url('../asset/maman.jpg')"></div></div>
+      <div class="scene-veil"></div>
+      <div class="scene-content">
+        <p class="scene-eyebrow" data-key="s6_eyebrow">VIII</p>
+        <h1 class="scene-title" data-key-html="s6_title">Le lien<br>qui traverse</h1>
+        <p class="scene-text" data-key="s6_text">On peint rarement un visage sans peindre ce qu'il nous a donné.</p>
+      </div>
+    </section>
+
+    <section class="scene" data-scene="10">
+      <div class="scene-bg-layer"><div class="scene-bg" style="background-image:url('../asset/monsieur.jpg')"></div></div>
+      <div class="scene-veil"></div>
+      <div class="scene-content">
+        <p class="scene-eyebrow" data-key="s7_eyebrow">IX</p>
+        <h1 class="scene-title" data-key-html="s7_title">Le regard<br>qui reste</h1>
+        <p class="scene-text" data-key="s7_text">Un portrait, c'est un instant qu'on refuse de laisser partir.</p>
+      </div>
+    </section>
+
+    <section class="scene scene-outro" data-scene="11">
+      <div class="scene-veil scene-veil-solid"></div>
+      <div class="scene-content">
+        <p class="scene-eyebrow" data-key="outro_eyebrow">Fin du parcours</p>
+        <h1 class="scene-title" data-key="outro_title">Sebastien Lecuze</h1>
+        <p class="scene-text" data-key="outro_text">Peintre de la nature et du portrait, Lyon.</p>
+        <a href="../accueil.html" class="scene-cta" data-key="outro_cta">Découvrir les œuvres</a>
+      </div>
+    </section>
+
+  </main>
+
+<script src="js/lang.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

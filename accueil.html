@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="SebARTian Lecuze — Peintre à l'huile à Lyon. Peintures réalistes, nature et portraits. Commandes privées disponibles.">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="SebARTian Lecuze">
+  <meta property="og:title" content="SebARTian Lecuze — Peintre à l'huile, Lyon">
+  <meta property="og:description" content="Peintures à l'huile réalistes — nature et portraits. Chaque toile est un dialogue entre lumière, matière et émotion.">
+  <meta property="og:image" content="https://www.sebastienlecuze.art/asset/peintre.jpg">
+  <meta property="og:url" content="https://www.sebastienlecuze.art/accueil.html">
+
+  <title>SebARTian Lecuze — Peintre à l'huile, Lyon</title>
+
+  <!-- Schema.org — Artist -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Sebastien Lecuze",
+    "alternateName": "SebARTian Lecuze",
+    "jobTitle": "Peintre à l'huile",
+    "description": "Peintre à l'huile réaliste basé à Lyon, France. Spécialisé en peintures de nature et portraits.",
+    "url": "https://www.sebastienlecuze.art",
+    "email": "contact@sebastienlecuze.art",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Lyon",
+      "addressCountry": "FR"
+    },
+    "knowsAbout": ["Peinture à l'huile", "Portraits", "Paysages", "Réalisme"],
+    "sameAs": []
+  }
+  </script>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23123809'/%3E%3Ctext x='32' y='45' font-family='Georgia,serif' font-size='38' fill='%23F5F2EC' text-anchor='middle'%3ES%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ── Navigation ──────────────────────────────────────────────────────── -->
+  <nav class="site-nav" id="site-nav">
+    <a href="accueil.html" class="nav-logo">Seb<span>ART</span>ian Lecuze</a>
+
+    <ul class="nav-links">
+      <li><a href="accueil.html" data-key="nav_home">Accueil</a></li>
+      <li><a href="works.html" data-key="nav_gallery">Galerie</a></li>
+      <li><a href="about.html" data-key="nav_about">En savoir +</a></li>
+      <li><a href="contact.html" data-key="nav_contact">Contact</a></li>
+    </ul>
+
+    <div class="nav-right">
+      <div class="lang-toggle">
+        <button class="lang-btn active" data-lang="fr" onclick="applyLang('fr')">FR</button>
+        <span class="lang-sep">/</span>
+        <button class="lang-btn" data-lang="en" onclick="applyLang('en')">EN</button>
+      </div>
+    </div>
+
+    <button class="nav-hamburger" aria-label="Menu" id="hamburger">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- Mobile overlay -->
+  <div class="nav-overlay" id="nav-overlay">
+    <button class="nav-overlay-close" id="nav-overlay-close">&times;</button>
+    <a href="accueil.html" data-key="nav_home">Accueil</a>
+    <a href="works.html" data-key="nav_gallery">Galerie</a>
+    <a href="about.html" data-key="nav_about">En savoir +</a>
+    <a href="contact.html" data-key="nav_contact">Contact</a>
+    <div class="lang-toggle">
+      <button class="lang-btn active" data-lang="fr" onclick="applyLang('fr')">FR</button>
+      <span class="lang-sep">/</span>
+      <button class="lang-btn" data-lang="en" onclick="applyLang('en')">EN</button>
+    </div>
+  </div>
+
+  <!-- ── Hero — asset montagne, pas de texte (à définir) ──────────────────── -->
+  <section class="hero" style="min-height:80vh;align-items:center;justify-content:center;">
+    <div class="hero-bg">
+      <img src="asset/montagne.jpg" alt="Paysage de montagne — SebARTian Lecuze" style="opacity:1;">
+      <div style="position:absolute;inset:0;background:linear-gradient(to bottom, rgba(9,28,4,.5) 0%, rgba(9,28,4,.25) 25%, rgba(9,28,4,.35) 70%, rgba(18,56,9,.75) 100%);"></div>
+    </div>
+  </section>
+
+  <!-- ── Intro artiste — photo perso + texte + CTA "En savoir +" ─────────── -->
+  <section class="section-about">
+    <div class="about-img-wrap reveal">
+      <img src="asset/peintre.jpg" alt="Sebastien Lecuze, peintre">
+    </div>
+    <div class="about-text reveal">
+      <span class="eyebrow">L'artiste</span>
+      <span class="temp-badge">Texte temporaire — à remplacer</span>
+      <h2>Sebastien Lecuze, peintre à l'huile</h2>
+      <div class="divider-amber"></div>
+      <p>Peintre à l'huile installé à Lyon, Sebastien explore la nature et le portrait avec un réalisme lisse et une lumière soignée. Chaque toile est le fruit d'une observation patiente, portée par la volonté de capter une émotion juste.</p>
+      <a href="about.html" class="btn btn-outline mt-md">En savoir +</a>
+    </div>
+  </section>
+
+  <!-- ── Grille 4 blocs — 1 texte/CTA galerie + 3 œuvres en avant ─────────── -->
+  <section class="section-quad-grid">
+    <div class="quad-cell quad-cell-text reveal">
+      <span class="eyebrow">Sélection</span>
+      <span class="temp-badge">Texte temporaire — à remplacer</span>
+      <h3>Découvrir la galerie</h3>
+      <p style="color:var(--cream-muted);font-size:.9rem;">Nature, portraits et animaux — une collection de toiles à l'huile, chacune pensée comme une étude de lumière.</p>
+      <a href="works.html" class="btn btn-outline">Voir la galerie</a>
+    </div>
+    <div class="quad-cell reveal">
+      <img src="asset/Arbre.jpg" alt="Œuvre en avant — SebARTian Lecuze" class="lightbox-trigger">
+    </div>
+    <div class="quad-cell reveal">
+      <img src="asset/tortue.jpg" alt="Œuvre en avant — SebARTian Lecuze" class="lightbox-trigger">
+    </div>
+    <div class="quad-cell reveal">
+      <img src="asset/plongé.jpg" alt="Œuvre en avant — SebARTian Lecuze" class="lightbox-trigger">
+    </div>
+  </section>
+
+  <!-- ── Lightbox ─────────────────────────────────────────────────────────── -->
+  <div class="lightbox" id="lightbox">
+    <button class="lightbox-close" id="lightbox-close" aria-label="Fermer">&times;</button>
+    <img id="lightbox-img" src="" alt="">
+  </div>
+
+  <!-- ── Bloc final — texte à gauche, photo à droite (inversé) ────────────── -->
+  <section class="section-nature-editorial">
+    <div class="nature-editorial-text reveal">
+      <span class="eyebrow">L'artiste</span>
+      <span class="temp-badge">Texte temporaire — à remplacer</span>
+      <h2 style="margin-bottom:1.5rem;">Peindre, un besoin quotidien</h2>
+      <p style="color:var(--cream-muted);">La peinture rythme le quotidien de Sebastien — un temps suspendu, entre observation et geste précis, où chaque toile prend forme lentement, à la lumière naturelle de l'atelier.</p>
+    </div>
+    <div class="nature-editorial-img">
+      <img src="asset/peintre 2.jpg" alt="Sebastien Lecuze en train de peindre">
+    </div>
+  </section>
+
+  <!-- ── Footer ───────────────────────────────────────────────────────────── -->
+  <footer class="site-footer">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-logo">Seb<span>ART</span>ian Lecuze</div>
+        <p class="footer-tagline" data-key="footer_tagline">Peintre à l'huile · Lyon, France</p>
+        <a href="mailto:contact@sebastienlecuze.art" class="footer-email">contact@sebastienlecuze.art</a>
+      </div>
+      <div>
+        <p class="footer-nav-title" data-key="footer_nav_title">Navigation</p>
+        <ul class="footer-nav-list">
+          <li><a href="accueil.html" data-key="nav_home">Accueil</a></li>
+          <li><a href="works.html" data-key="nav_gallery">Galerie</a></li>
+          <li><a href="about.html" data-key="nav_about">En savoir +</a></li>
+          <li><a href="contact.html" data-key="footer_contact">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="footer-newsletter-title" data-key="footer_newsletter_title">Restez informé</p>
+        <p class="footer-newsletter-text" data-key="footer_newsletter_text">Nouvelles œuvres, disponibilités de commande — en avant-première.</p>
+        <form class="newsletter-form">
+          <input type="email" data-key-placeholder="footer_newsletter_placeholder" placeholder="Votre e-mail">
+          <button type="submit" data-key="footer_newsletter_btn">OK →</button>
+        </form>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span class="footer-copy" data-key="footer_copy">© 2026 SebARTian Lecuze — Tous droits réservés</span>
+    </div>
+  </footer>
+
+  <script src="data/paintings.js"></script>
+  <script src="js/lang.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

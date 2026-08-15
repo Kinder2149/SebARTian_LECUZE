@@ -1,17 +1,20 @@
+// PLACEHOLDER — titres, catégories, dimensions et statuts à confirmer avec le client.
+// Les anciens fichiers asset/ ont été remplacés par de nouveaux (session 6) ;
+// ce mapping est une hypothèse de départ basée sur le nom de fichier, à valider.
 const paintings = [
   {
     id: 1,
-    slug: "kata-tjuta",
+    slug: "arbre",
     category: "nature",
-    title_fr: "Les Kata Tjuta",
-    title_en: "The Kata Tjuta",
+    title_fr: "[Titre à confirmer] — Arbre",
+    title_en: "[Title to confirm] — Tree",
     medium_fr: "Huile sur toile",
     medium_en: "Oil on canvas",
-    dimensions: "60 × 30 cm",
-    year: 2023,
-    status: "vendu",
+    dimensions: "À confirmer",
+    year: 2024,
+    status: "disponible",
     imgs: [
-      { src: "asset/1782477208988.jpg", label_fr: "Vue de face", label_en: "Front view", placeholder: false },
+      { src: "asset/Arbre.jpg", label_fr: "Vue de face", label_en: "Front view", placeholder: false },
       { src: "", label_fr: "Vue de détail", label_en: "Detail view", placeholder: true },
       { src: "", label_fr: "Vue d'ensemble", label_en: "Overall view", placeholder: true },
       { src: "", label_fr: "Vue encadrée", label_en: "Framed view", placeholder: true }
@@ -19,17 +22,17 @@ const paintings = [
   },
   {
     id: 2,
-    slug: "saule-pleureur",
+    slug: "montagne",
     category: "nature",
-    title_fr: "Le Saule Pleureur",
-    title_en: "The Weeping Willow",
+    title_fr: "[Titre à confirmer] — Montagne",
+    title_en: "[Title to confirm] — Mountain",
     medium_fr: "Huile sur toile",
     medium_en: "Oil on canvas",
-    dimensions: "50 × 60 cm",
-    year: 2023,
-    status: "vendu",
+    dimensions: "À confirmer",
+    year: 2024,
+    status: "disponible",
     imgs: [
-      { src: "asset/1782477015244.jpg", label_fr: "Vue de face", label_en: "Front view", placeholder: false },
+      { src: "asset/montagne.jpg", label_fr: "Vue de face", label_en: "Front view", placeholder: false },
       { src: "", label_fr: "Vue de détail", label_en: "Detail view", placeholder: true },
       { src: "", label_fr: "Vue d'ensemble", label_en: "Overall view", placeholder: true },
       { src: "", label_fr: "Vue encadrée", label_en: "Framed view", placeholder: true }
@@ -37,17 +40,17 @@ const paintings = [
   },
   {
     id: 3,
-    slug: "immersion",
+    slug: "plongee",
     category: "nature",
-    title_fr: "Immersion",
-    title_en: "Immersion",
+    title_fr: "[Titre à confirmer] — Plongée",
+    title_en: "[Title to confirm] — Dive",
     medium_fr: "Huile sur toile",
     medium_en: "Oil on canvas",
-    dimensions: "60 × 80 cm",
+    dimensions: "À confirmer",
     year: 2024,
     status: "disponible",
     imgs: [
-      { src: "asset/1782477015275.jpg", label_fr: "Vue de face", label_en: "Front view", placeholder: false },
+      { src: "asset/plongé.jpg", label_fr: "Vue de face", label_en: "Front view", placeholder: false },
       { src: "", label_fr: "Vue de détail", label_en: "Detail view", placeholder: true },
       { src: "", label_fr: "Vue d'ensemble", label_en: "Overall view", placeholder: true },
       { src: "", label_fr: "Vue encadrée", label_en: "Framed view", placeholder: true }
@@ -55,17 +58,17 @@ const paintings = [
   },
   {
     id: 4,
-    slug: "regard-touareg",
-    category: "portraits",
-    title_fr: "Regard Touareg",
-    title_en: "Tuareg Gaze",
+    slug: "tortue",
+    category: "animaux",
+    title_fr: "[Titre à confirmer] — Tortue",
+    title_en: "[Title to confirm] — Turtle",
     medium_fr: "Huile sur toile",
     medium_en: "Oil on canvas",
-    dimensions: "40 × 50 cm",
-    year: 2023,
-    status: "vendu",
+    dimensions: "À confirmer",
+    year: 2024,
+    status: "disponible",
     imgs: [
-      { src: "asset/1782477015212.jpg", label_fr: "Vue de face", label_en: "Front view", placeholder: false },
+      { src: "asset/tortue.jpg", label_fr: "Vue de face", label_en: "Front view", placeholder: false },
       { src: "", label_fr: "Vue de détail", label_en: "Detail view", placeholder: true },
       { src: "", label_fr: "Vue d'ensemble", label_en: "Overall view", placeholder: true },
       { src: "", label_fr: "Vue encadrée", label_en: "Framed view", placeholder: true }
@@ -73,17 +76,17 @@ const paintings = [
   },
   {
     id: 5,
-    slug: "un-temple-un-pilier",
+    slug: "femme-du-desert",
     category: "portraits",
-    title_fr: "Un temple, un pilier, une perle",
-    title_en: "A Temple, a Pillar, a Pearl",
+    title_fr: "[Titre à confirmer] — Femme du désert",
+    title_en: "[Title to confirm] — Desert woman",
     medium_fr: "Huile sur toile",
     medium_en: "Oil on canvas",
-    dimensions: "50 × 70 cm",
-    year: 2023,
-    status: "vendu",
+    dimensions: "À confirmer",
+    year: 2024,
+    status: "disponible",
     imgs: [
-      { src: "asset/1782476758958.jpg", label_fr: "Vue de face", label_en: "Front view", placeholder: false },
+      { src: "asset/femme du désert.jpg", label_fr: "Vue de face", label_en: "Front view", placeholder: false },
       { src: "", label_fr: "Vue de détail", label_en: "Detail view", placeholder: true },
       { src: "", label_fr: "Vue d'ensemble", label_en: "Overall view", placeholder: true },
       { src: "", label_fr: "Vue encadrée", label_en: "Framed view", placeholder: true }
@@ -91,17 +94,17 @@ const paintings = [
   },
   {
     id: 6,
-    slug: "tortue-de-mer",
-    category: "nature",
-    title_fr: "Tortue de mer",
-    title_en: "Sea Turtle",
+    slug: "maman",
+    category: "portraits",
+    title_fr: "[Titre à confirmer] — Maman",
+    title_en: "[Title to confirm] — Mother",
     medium_fr: "Huile sur toile",
     medium_en: "Oil on canvas",
-    dimensions: "40 × 50 cm",
+    dimensions: "À confirmer",
     year: 2024,
     status: "disponible",
     imgs: [
-      { src: "asset/1782476759017.jpg", label_fr: "Vue de face", label_en: "Front view", placeholder: false },
+      { src: "asset/maman.jpg", label_fr: "Vue de face", label_en: "Front view", placeholder: false },
       { src: "", label_fr: "Vue de détail", label_en: "Detail view", placeholder: true },
       { src: "", label_fr: "Vue d'ensemble", label_en: "Overall view", placeholder: true },
       { src: "", label_fr: "Vue encadrée", label_en: "Framed view", placeholder: true }
@@ -109,17 +112,17 @@ const paintings = [
   },
   {
     id: 7,
-    slug: "dualite",
+    slug: "mamie",
     category: "portraits",
-    title_fr: "Dualité",
-    title_en: "Duality",
+    title_fr: "[Titre à confirmer] — Mamie",
+    title_en: "[Title to confirm] — Grandmother",
     medium_fr: "Huile sur toile",
     medium_en: "Oil on canvas",
-    dimensions: "50 × 50 cm",
+    dimensions: "À confirmer",
     year: 2024,
     status: "disponible",
     imgs: [
-      { src: "asset/1782476758989.jpg", label_fr: "Vue de face", label_en: "Front view", placeholder: false },
+      { src: "asset/mamie.jpg", label_fr: "Vue de face", label_en: "Front view", placeholder: false },
       { src: "", label_fr: "Vue de détail", label_en: "Detail view", placeholder: true },
       { src: "", label_fr: "Vue d'ensemble", label_en: "Overall view", placeholder: true },
       { src: "", label_fr: "Vue encadrée", label_en: "Framed view", placeholder: true }
@@ -127,17 +130,17 @@ const paintings = [
   },
   {
     id: 8,
-    slug: "portrait-mere-enfant",
+    slug: "monsieur",
     category: "portraits",
-    title_fr: "Portrait — Mère et enfant",
-    title_en: "Portrait — Mother and Child",
+    title_fr: "[Titre à confirmer] — Monsieur",
+    title_en: "[Title to confirm] — Man",
     medium_fr: "Huile sur toile",
     medium_en: "Oil on canvas",
     dimensions: "À confirmer",
-    year: 2023,
-    status: "vendu",
+    year: 2024,
+    status: "disponible",
     imgs: [
-      { src: "asset/1782477015170.jpg", label_fr: "Vue de face", label_en: "Front view", placeholder: false },
+      { src: "asset/monsieur.jpg", label_fr: "Vue de face", label_en: "Front view", placeholder: false },
       { src: "", label_fr: "Vue de détail", label_en: "Detail view", placeholder: true },
       { src: "", label_fr: "Vue d'ensemble", label_en: "Overall view", placeholder: true },
       { src: "", label_fr: "Vue encadrée", label_en: "Framed view", placeholder: true }
@@ -145,4 +148,12 @@ const paintings = [
   }
 ];
 
-paintings.forEach(p => { p.img = p.imgs[0].src; });
+paintings.forEach(p => {
+  p.img = p.imgs[0].src;
+  p.price_fr = p.price_fr || "Prix sur demande";
+  p.price_en = p.price_en || "Price on request";
+  p.description_fr = p.description_fr || "[Description du tableau à venir — à fournir par le client]";
+  p.description_en = p.description_en || "[Painting description to come — to be provided by the client]";
+  p.artist_note_fr = p.artist_note_fr || "[Petit mot de l'artiste sur ce tableau — à venir]";
+  p.artist_note_en = p.artist_note_en || "[A short note from the artist about this painting — to come]";
+});

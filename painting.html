@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="SebARTian Lecuze — Détail d'un tableau, huile sur toile.">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="SebARTian Lecuze">
+  <meta property="og:title" content="SebARTian Lecuze — Tableau">
+  <meta property="og:url" content="https://www.sebastienlecuze.art/painting.html">
+
+  <title>Tableau — SebARTian Lecuze</title>
+
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23123809'/%3E%3Ctext x='32' y='45' font-family='Georgia,serif' font-size='38' fill='%23F5F2EC' text-anchor='middle'%3ES%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ── Navigation ──────────────────────────────────────────────────────── -->
+  <nav class="site-nav" id="site-nav">
+    <a href="accueil.html" class="nav-logo">Seb<span>ART</span>ian Lecuze</a>
+
+    <ul class="nav-links">
+      <li><a href="accueil.html" data-key="nav_home">Accueil</a></li>
+      <li><a href="works.html" class="active" data-key="nav_gallery">Galerie</a></li>
+      <li><a href="about.html" data-key="nav_about">En savoir +</a></li>
+      <li><a href="contact.html" data-key="nav_contact">Contact</a></li>
+    </ul>
+
+    <div class="nav-right">
+      <div class="lang-toggle">
+        <button class="lang-btn active" data-lang="fr" onclick="applyLang('fr')">FR</button>
+        <span class="lang-sep">/</span>
+        <button class="lang-btn" data-lang="en" onclick="applyLang('en')">EN</button>
+      </div>
+    </div>
+
+    <button class="nav-hamburger" aria-label="Menu" id="hamburger">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- Mobile overlay -->
+  <div class="nav-overlay" id="nav-overlay">
+    <button class="nav-overlay-close" id="nav-overlay-close">&times;</button>
+    <a href="accueil.html" data-key="nav_home">Accueil</a>
+    <a href="works.html" data-key="nav_gallery">Galerie</a>
+    <a href="about.html" data-key="nav_about">En savoir +</a>
+    <a href="contact.html" data-key="nav_contact">Contact</a>
+    <div class="lang-toggle">
+      <button class="lang-btn active" data-lang="fr" onclick="applyLang('fr')">FR</button>
+      <span class="lang-sep">/</span>
+      <button class="lang-btn" data-lang="en" onclick="applyLang('en')">EN</button>
+    </div>
+  </div>
+
+  <!-- ── Tableau — visuel + profils ──────────────────────────────────────── -->
+  <section class="painting-detail">
+    <div class="painting-main">
+      <div class="painting-flip" id="painting-flip">
+        <div class="painting-flip-inner">
+          <div class="painting-flip-front">
+            <img id="painting-main-img" src="" alt="">
+          </div>
+          <div class="painting-flip-back">
+            <span class="eyebrow">Description</span>
+            <p id="painting-description"></p>
+          </div>
+        </div>
+      </div>
+      <span class="painting-flip-hint" data-key="painting_flip_hint">Cliquer sur le tableau pour voir la description</span>
+    </div>
+
+    <div class="painting-profiles" id="painting-profiles">
+      <!-- Rempli dynamiquement par JS -->
+    </div>
+  </section>
+
+  <!-- ── Mot de l'artiste + détails + prix ────────────────────────────────── -->
+  <section class="painting-info">
+    <div class="painting-info-note reveal">
+      <span class="eyebrow" data-key="painting_note_label">Mot de l'artiste</span>
+      <p id="painting-artist-note"></p>
+    </div>
+    <div class="painting-info-details reveal">
+      <h1 id="painting-title"></h1>
+      <ul class="painting-detail-list">
+        <li><span data-key="painting_medium_label">Technique</span><span id="painting-medium"></span></li>
+        <li><span data-key="painting_dimensions_label">Dimensions</span><span id="painting-dimensions"></span></li>
+        <li><span data-key="painting_year_label">Année</span><span id="painting-year"></span></li>
+      </ul>
+      <div class="divider-amber"></div>
+      <span class="painting-price" id="painting-price"></span>
+      <a href="mailto:contact@sebastienlecuze.art" id="painting-enquire" class="btn btn-primary mt-md">Demander des informations</a>
+    </div>
+  </section>
+
+  <!-- ── Footer ───────────────────────────────────────────────────────────── -->
+  <footer class="site-footer">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-logo">Seb<span>ART</span>ian Lecuze</div>
+        <p class="footer-tagline" data-key="footer_tagline">Peintre à l'huile · Lyon, France</p>
+        <a href="mailto:contact@sebastienlecuze.art" class="footer-email">contact@sebastienlecuze.art</a>
+      </div>
+      <div>
+        <p class="footer-nav-title" data-key="footer_nav_title">Navigation</p>
+        <ul class="footer-nav-list">
+          <li><a href="accueil.html" data-key="nav_home">Accueil</a></li>
+          <li><a href="works.html" data-key="nav_gallery">Galerie</a></li>
+          <li><a href="about.html" data-key="nav_about">En savoir +</a></li>
+          <li><a href="contact.html" data-key="footer_contact">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="footer-newsletter-title" data-key="footer_newsletter_title">Restez informé</p>
+        <p class="footer-newsletter-text" data-key="footer_newsletter_text">Nouvelles œuvres, disponibilités de commande — en avant-première.</p>
+        <form class="newsletter-form">
+          <input type="email" data-key-placeholder="footer_newsletter_placeholder" placeholder="Votre e-mail">
+          <button type="submit" data-key="footer_newsletter_btn">OK →</button>
+        </form>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span class="footer-copy" data-key="footer_copy">© 2026 SebARTian Lecuze — Tous droits réservés</span>
+    </div>
+  </footer>
+
+  <script src="data/paintings.js"></script>
+  <script src="js/lang.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
