@@ -1,5 +1,21 @@
 # PROJET_CONTEXTE — SebARTian Lecuze
 
+## STATUT — fait foi pour les statuts (lu par Pilotage)
+
+```
+STATUT DU PROJET : En développement
+MISSION : V1 du site — En implémentation
+  Étape : Vrai email du client à câbler — Planifiée — critère : ?
+  Étape : Photos et textes définitifs — Planifiée — critère : ?
+  Étape : Descriptions, mots de l'artiste et prix par tableau — Planifiée — critère : ?
+  Étape : SEO anglais réel (pages statiques + hreflang) — Planifiée — critère : ?
+  Étape : Liens Instagram/Facebook réels — Planifiée — critère : ?
+  Étape : Initialiser graphify-out/ — Planifiée — critère : ?
+IDÉES PARQUÉES :
+  (aucune)
+```
+*(Bloc ajouté le 2026-10-30, validé par Kinder. Nom de la mission tiré des « Contraintes V1 ».)*
+
 ## 1. Client
 Sebastien Lecuze — peintre à l'huile, Lyon, France.
 Spécialités : nature et portraits. Style : coup de pinceau très lisse, fort contraste, lumière centrale.
