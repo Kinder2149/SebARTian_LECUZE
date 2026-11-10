@@ -1,5 +1,16 @@
 # Changelog — SebARTian Lecuze
 
+## 2026-11-10 — Tri des projets (lot 5)
+- Critères vérifiables à l'écran écrits pour les 6 étapes « Planifiée » du bloc STATUT (PROJET_CONTEXTE.md)
+
+## Session 6 — Août 2026 (refonte architecture + palette)
+- Nouvelle nav à 4 onglets (Accueil/Galerie/En savoir+/Contact) ; `commissions.html` et `testimonials.html` supprimées
+- Nouvelle page `painting.html` générique (fiche tableau par `?slug=`, flip CSS, profils multiples, lightbox galerie)
+- `about.html` reconstruite en 3 blocs alternés photo/texte, textes à la première personne
+- Palette clarifiée : vert forêt `#123809` seule couleur principale, blanc en secondaire (décision client)
+- Page d'introduction `univers/` (scrollytelling) intégrée comme point d'entrée : `index.html` redirige vers `univers/index.html`, ancienne accueil renommée `accueil.html`
+- Nettoyage : ~600 lignes de CSS mort supprimées, 3 `og:image` cassées corrigées, tokens de couleur de `univers/css/style.css` synchronisés
+
 ## Session 5 — 3 juillet 2026 (audit + corrections)
 - **Bug accueil** : `renderWorksGrid()` (main.js) écrasait la grille vedette de `index.html` (8 tableaux + 24 placeholders au lieu des 3 œuvres). Renderers unifiés dans `js/main.js` (`renderFeaturedGrid` → `#featured-grid`, `renderWorksGrid` → `#works-grid`), scripts inline dupliqués supprimés de `index.html` et `works.html`
 - **Bug i18n** : le toggle FR/EN ne re-rendait pas les cartes générées en JS — `applyLang()` re-déclenche désormais les deux grilles et met à jour `<html lang>`

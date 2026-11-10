@@ -5,12 +5,12 @@
 ```
 STATUT DU PROJET : En développement
 MISSION : V1 du site — En implémentation
-  Étape : Vrai email du client à câbler — Planifiée — critère : ?
-  Étape : Photos et textes définitifs — Planifiée — critère : ?
-  Étape : Descriptions, mots de l'artiste et prix par tableau — Planifiée — critère : ?
-  Étape : SEO anglais réel (pages statiques + hreflang) — Planifiée — critère : ?
-  Étape : Liens Instagram/Facebook réels — Planifiée — critère : ?
-  Étape : Initialiser graphify-out/ — Planifiée — critère : ?
+  Étape : Vrai email du client à câbler — Planifiée — critère : sur la page Contact, le bouton d'envoi ouvre un message adressé à l'email réel du client (plus contact@sebastienlecuze.art), visible dans la fenêtre de messagerie
+  Étape : Photos et textes définitifs — Planifiée — critère : sur Accueil et En savoir +, plus aucun badge « Texte temporaire » et les photos affichées sont celles de l'artiste ; en Galerie, plus aucun titre « [à confirmer] »
+  Étape : Descriptions, mots de l'artiste et prix par tableau — Planifiée — critère : en ouvrant chacun des 8 tableaux depuis la Galerie, la fiche montre une description, un mot de l'artiste et un prix propres au tableau (plus de texte générique)
+  Étape : SEO anglais réel (pages statiques + hreflang) — Planifiée — critère : une adresse de page en anglais s'ouvre directement avec son texte en anglais, sans passer par le bouton FR/EN ; le code source de chaque page montre les balises hreflang FR et EN
+  Étape : Liens Instagram/Facebook réels — Planifiée — critère : en bas de page, un clic sur l'icône Instagram (et Facebook si le client en a un) ouvre le vrai compte du client ; sans compte, aucune icône n'est affichée
+  Étape : Initialiser graphify-out/ — Planifiée — critère : le dossier graphify-out/ existe dans le projet avec un fichier GRAPH_REPORT.md lisible (décision de Kinder, R28)
 IDÉES PARQUÉES :
   (aucune)
 ```
