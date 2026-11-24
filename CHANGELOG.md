@@ -1,5 +1,8 @@
 # Changelog — SebARTian Lecuze
 
+## 2026-11-24 — Mise à plat (v7.7, lot 5)
+- [STATUT] statut unique En pause
+
 ## 2026-11-10 — Tri des projets (lot 5)
 - Critères vérifiables à l'écran écrits pour les 6 étapes « Planifiée » du bloc STATUT (PROJET_CONTEXTE.md)
 
