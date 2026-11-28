@@ -1,10 +1,10 @@
 # PROJET_CONTEXTE — SebARTian Lecuze
 
-## STATUT — fait foi pour les statuts (lu par Pilotage)
+## STATUT — fait foi pour les statuts (lu par Pilotage et par le tableau de mission)
 
 ```
-STATUT DU PROJET : En développement
-MISSION : V1 du site — En implémentation
+STATUT DU PROJET : En pause
+MISSION : V1 du site — En attente (mise en pause du projet le 2026-11-24, mise à plat v7.7 : limite de 5 projets actifs)
   Étape : Vrai email du client à câbler — Planifiée — critère : sur la page Contact, le bouton d'envoi ouvre un message adressé à l'email réel du client (plus contact@sebastienlecuze.art), visible dans la fenêtre de messagerie
   Étape : Photos et textes définitifs — Planifiée — critère : sur Accueil et En savoir +, plus aucun badge « Texte temporaire » et les photos affichées sont celles de l'artiste ; en Galerie, plus aucun titre « [à confirmer] »
   Étape : Descriptions, mots de l'artiste et prix par tableau — Planifiée — critère : en ouvrant chacun des 8 tableaux depuis la Galerie, la fiche montre une description, un mot de l'artiste et un prix propres au tableau (plus de texte générique)
